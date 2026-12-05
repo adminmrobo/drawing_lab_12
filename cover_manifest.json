@@ -1,0 +1,1443 @@
+{
+ "series": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실",
+ "date": "2026-12-05",
+ "total": 205,
+ "pending": 205,
+ "images": {
+  "ref_croquis_teacher": {
+   "file": "ref_croquis_teacher.webp",
+   "page": "index.html",
+   "part": "크로키 착장 기준 시트",
+   "style": "anime",
+   "status": "pending"
+  },
+  "ref_croquis_haru": {
+   "file": "ref_croquis_haru.webp",
+   "page": "index.html",
+   "part": "크로키 착장 기준 시트",
+   "style": "anime",
+   "status": "pending"
+  },
+  "ref_croquis_sia": {
+   "file": "ref_croquis_sia.webp",
+   "page": "index.html",
+   "part": "크로키 착장 기준 시트",
+   "style": "anime",
+   "status": "pending"
+  },
+  "ref_croquis_moa": {
+   "file": "ref_croquis_moa.webp",
+   "page": "index.html",
+   "part": "크로키 착장 기준 시트",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_01": {
+   "file": "cover_01.webp",
+   "page": "01_face.html",
+   "part": "1부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c1_1_teacher": {
+   "file": "c1_1_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-1 얼굴은 구 위의 십자선에 얹는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_1_haru": {
+   "file": "c1_1_haru.webp",
+   "page": "01_face.html",
+   "part": "1-1 얼굴은 구 위의 십자선에 얹는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_1_sia": {
+   "file": "c1_1_sia.webp",
+   "page": "01_face.html",
+   "part": "1-1 얼굴은 구 위의 십자선에 얹는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_1_moa": {
+   "file": "c1_1_moa.webp",
+   "page": "01_face.html",
+   "part": "1-1 얼굴은 구 위의 십자선에 얹는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_2_teacher": {
+   "file": "c1_2_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-2 윤곽 네 가지는 가로세로비와 턱의 각으로 가른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_2_haru": {
+   "file": "c1_2_haru.webp",
+   "page": "01_face.html",
+   "part": "1-2 윤곽 네 가지는 가로세로비와 턱의 각으로 가른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_2_sia": {
+   "file": "c1_2_sia.webp",
+   "page": "01_face.html",
+   "part": "1-2 윤곽 네 가지는 가로세로비와 턱의 각으로 가른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_2_moa": {
+   "file": "c1_2_moa.webp",
+   "page": "01_face.html",
+   "part": "1-2 윤곽 네 가지는 가로세로비와 턱의 각으로 가른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_3_teacher": {
+   "file": "c1_3_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-3 눈은 윗눈꺼풀 선 하나를 기준으로 놓는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_3_haru": {
+   "file": "c1_3_haru.webp",
+   "page": "01_face.html",
+   "part": "1-3 눈은 윗눈꺼풀 선 하나를 기준으로 놓는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_3_sia": {
+   "file": "c1_3_sia.webp",
+   "page": "01_face.html",
+   "part": "1-3 눈은 윗눈꺼풀 선 하나를 기준으로 놓는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_3_moa": {
+   "file": "c1_3_moa.webp",
+   "page": "01_face.html",
+   "part": "1-3 눈은 윗눈꺼풀 선 하나를 기준으로 놓는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_4_teacher": {
+   "file": "c1_4_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-4 눈매는 기울기와 높이, 시선은 눈동자의 방향이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_4_haru": {
+   "file": "c1_4_haru.webp",
+   "page": "01_face.html",
+   "part": "1-4 눈매는 기울기와 높이, 시선은 눈동자의 방향이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_4_sia": {
+   "file": "c1_4_sia.webp",
+   "page": "01_face.html",
+   "part": "1-4 눈매는 기울기와 높이, 시선은 눈동자의 방향이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_4_moa": {
+   "file": "c1_4_moa.webp",
+   "page": "01_face.html",
+   "part": "1-4 눈매는 기울기와 높이, 시선은 눈동자의 방향이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_5_teacher": {
+   "file": "c1_5_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-5 코는 그림자 한 점, 입은 폭과 벌림 두 숫자",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_5_haru": {
+   "file": "c1_5_haru.webp",
+   "page": "01_face.html",
+   "part": "1-5 코는 그림자 한 점, 입은 폭과 벌림 두 숫자",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_5_sia": {
+   "file": "c1_5_sia.webp",
+   "page": "01_face.html",
+   "part": "1-5 코는 그림자 한 점, 입은 폭과 벌림 두 숫자",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_5_moa": {
+   "file": "c1_5_moa.webp",
+   "page": "01_face.html",
+   "part": "1-5 코는 그림자 한 점, 입은 폭과 벌림 두 숫자",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_6_teacher": {
+   "file": "c1_6_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-6 얼굴 각도 아홉 방향",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_6_haru": {
+   "file": "c1_6_haru.webp",
+   "page": "01_face.html",
+   "part": "1-6 얼굴 각도 아홉 방향",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_6_sia": {
+   "file": "c1_6_sia.webp",
+   "page": "01_face.html",
+   "part": "1-6 얼굴 각도 아홉 방향",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_6_moa": {
+   "file": "c1_6_moa.webp",
+   "page": "01_face.html",
+   "part": "1-6 얼굴 각도 아홉 방향",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_7_teacher": {
+   "file": "c1_7_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-7 표정 아홉 가지를 기본으로, 세기를 바꿔 열두 가지 변주",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_7_haru": {
+   "file": "c1_7_haru.webp",
+   "page": "01_face.html",
+   "part": "1-7 표정 아홉 가지를 기본으로, 세기를 바꿔 열두 가지 변주",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_7_sia": {
+   "file": "c1_7_sia.webp",
+   "page": "01_face.html",
+   "part": "1-7 표정 아홉 가지를 기본으로, 세기를 바꿔 열두 가지 변주",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_7_moa": {
+   "file": "c1_7_moa.webp",
+   "page": "01_face.html",
+   "part": "1-7 표정 아홉 가지를 기본으로, 세기를 바꿔 열두 가지 변주",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_8_teacher": {
+   "file": "c1_8_teacher.webp",
+   "page": "01_face.html",
+   "part": "1-8 볼·귀·홍조는 나이 인상을 바꾸지만, 성인 비율이 바닥을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_8_haru": {
+   "file": "c1_8_haru.webp",
+   "page": "01_face.html",
+   "part": "1-8 볼·귀·홍조는 나이 인상을 바꾸지만, 성인 비율이 바닥을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_8_sia": {
+   "file": "c1_8_sia.webp",
+   "page": "01_face.html",
+   "part": "1-8 볼·귀·홍조는 나이 인상을 바꾸지만, 성인 비율이 바닥을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c1_8_moa": {
+   "file": "c1_8_moa.webp",
+   "page": "01_face.html",
+   "part": "1-8 볼·귀·홍조는 나이 인상을 바꾸지만, 성인 비율이 바닥을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_02": {
+   "file": "cover_02.webp",
+   "page": "02_hair.html",
+   "part": "2부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c2_1_teacher": {
+   "file": "c2_1_teacher.webp",
+   "page": "02_hair.html",
+   "part": "2-1 머리카락은 가마에서 흘러나오는 다발이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_1_haru": {
+   "file": "c2_1_haru.webp",
+   "page": "02_hair.html",
+   "part": "2-1 머리카락은 가마에서 흘러나오는 다발이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_1_sia": {
+   "file": "c2_1_sia.webp",
+   "page": "02_hair.html",
+   "part": "2-1 머리카락은 가마에서 흘러나오는 다발이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_1_moa": {
+   "file": "c2_1_moa.webp",
+   "page": "02_hair.html",
+   "part": "2-1 머리카락은 가마에서 흘러나오는 다발이다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_2_teacher": {
+   "file": "c2_2_teacher.webp",
+   "page": "02_hair.html",
+   "part": "2-2 길이 세 가지는 끝이 어디에 닿는지로 적는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_2_haru": {
+   "file": "c2_2_haru.webp",
+   "page": "02_hair.html",
+   "part": "2-2 길이 세 가지는 끝이 어디에 닿는지로 적는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_2_sia": {
+   "file": "c2_2_sia.webp",
+   "page": "02_hair.html",
+   "part": "2-2 길이 세 가지는 끝이 어디에 닿는지로 적는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_2_moa": {
+   "file": "c2_2_moa.webp",
+   "page": "02_hair.html",
+   "part": "2-2 길이 세 가지는 끝이 어디에 닿는지로 적는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_3_teacher": {
+   "file": "c2_3_teacher.webp",
+   "page": "02_hair.html",
+   "part": "2-3 앞머리 하나로 성격 인상이 바뀐다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_3_haru": {
+   "file": "c2_3_haru.webp",
+   "page": "02_hair.html",
+   "part": "2-3 앞머리 하나로 성격 인상이 바뀐다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_3_sia": {
+   "file": "c2_3_sia.webp",
+   "page": "02_hair.html",
+   "part": "2-3 앞머리 하나로 성격 인상이 바뀐다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_3_moa": {
+   "file": "c2_3_moa.webp",
+   "page": "02_hair.html",
+   "part": "2-3 앞머리 하나로 성격 인상이 바뀐다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_4_teacher": {
+   "file": "c2_4_teacher.webp",
+   "page": "02_hair.html",
+   "part": "2-4 묶는 높이가 인상을, 소품 자리가 그 사람을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_4_haru": {
+   "file": "c2_4_haru.webp",
+   "page": "02_hair.html",
+   "part": "2-4 묶는 높이가 인상을, 소품 자리가 그 사람을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_4_sia": {
+   "file": "c2_4_sia.webp",
+   "page": "02_hair.html",
+   "part": "2-4 묶는 높이가 인상을, 소품 자리가 그 사람을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_4_moa": {
+   "file": "c2_4_moa.webp",
+   "page": "02_hair.html",
+   "part": "2-4 묶는 높이가 인상을, 소품 자리가 그 사람을 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_5_teacher": {
+   "file": "c2_5_teacher.webp",
+   "page": "02_hair.html",
+   "part": "2-5 머리카락은 끝일수록, 길수록 많이 움직인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_5_haru": {
+   "file": "c2_5_haru.webp",
+   "page": "02_hair.html",
+   "part": "2-5 머리카락은 끝일수록, 길수록 많이 움직인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_5_sia": {
+   "file": "c2_5_sia.webp",
+   "page": "02_hair.html",
+   "part": "2-5 머리카락은 끝일수록, 길수록 많이 움직인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c2_5_moa": {
+   "file": "c2_5_moa.webp",
+   "page": "02_hair.html",
+   "part": "2-5 머리카락은 끝일수록, 길수록 많이 움직인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_03": {
+   "file": "cover_03.webp",
+   "page": "03_body.html",
+   "part": "3부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c3_1_teacher": {
+   "file": "c3_1_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-1 성인은 7두신",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_1_haru": {
+   "file": "c3_1_haru.webp",
+   "page": "03_body.html",
+   "part": "3-1 성인은 7두신",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_1_sia": {
+   "file": "c3_1_sia.webp",
+   "page": "03_body.html",
+   "part": "3-1 성인은 7두신",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_1_moa": {
+   "file": "c3_1_moa.webp",
+   "page": "03_body.html",
+   "part": "3-1 성인은 7두신",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_2_teacher": {
+   "file": "c3_2_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-2 뼈가 드러나는 곳은 각지게, 살이 덮는 곳은 둥글게",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_2_haru": {
+   "file": "c3_2_haru.webp",
+   "page": "03_body.html",
+   "part": "3-2 뼈가 드러나는 곳은 각지게, 살이 덮는 곳은 둥글게",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_2_sia": {
+   "file": "c3_2_sia.webp",
+   "page": "03_body.html",
+   "part": "3-2 뼈가 드러나는 곳은 각지게, 살이 덮는 곳은 둥글게",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_2_moa": {
+   "file": "c3_2_moa.webp",
+   "page": "03_body.html",
+   "part": "3-2 뼈가 드러나는 곳은 각지게, 살이 덮는 곳은 둥글게",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_3_teacher": {
+   "file": "c3_3_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-3 팔을 들면 옆구리가 늘고 어깨가 올라간다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_3_haru": {
+   "file": "c3_3_haru.webp",
+   "page": "03_body.html",
+   "part": "3-3 팔을 들면 옆구리가 늘고 어깨가 올라간다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_3_sia": {
+   "file": "c3_3_sia.webp",
+   "page": "03_body.html",
+   "part": "3-3 팔을 들면 옆구리가 늘고 어깨가 올라간다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_3_moa": {
+   "file": "c3_3_moa.webp",
+   "page": "03_body.html",
+   "part": "3-3 팔을 들면 옆구리가 늘고 어깨가 올라간다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_4_teacher": {
+   "file": "c3_4_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-4 다리는 두 마디와 발 하나",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_4_haru": {
+   "file": "c3_4_haru.webp",
+   "page": "03_body.html",
+   "part": "3-4 다리는 두 마디와 발 하나",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_4_sia": {
+   "file": "c3_4_sia.webp",
+   "page": "03_body.html",
+   "part": "3-4 다리는 두 마디와 발 하나",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_4_moa": {
+   "file": "c3_4_moa.webp",
+   "page": "03_body.html",
+   "part": "3-4 다리는 두 마디와 발 하나",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_5_teacher": {
+   "file": "c3_5_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-5 앉으면 키는 앉은 자리 높이 + 3.45머리",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_5_haru": {
+   "file": "c3_5_haru.webp",
+   "page": "03_body.html",
+   "part": "3-5 앉으면 키는 앉은 자리 높이 + 3.45머리",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_5_sia": {
+   "file": "c3_5_sia.webp",
+   "page": "03_body.html",
+   "part": "3-5 앉으면 키는 앉은 자리 높이 + 3.45머리",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_5_moa": {
+   "file": "c3_5_moa.webp",
+   "page": "03_body.html",
+   "part": "3-5 앉으면 키는 앉은 자리 높이 + 3.45머리",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_6_teacher": {
+   "file": "c3_6_teacher.webp",
+   "page": "03_body.html",
+   "part": "3-6 나이 저울",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_6_haru": {
+   "file": "c3_6_haru.webp",
+   "page": "03_body.html",
+   "part": "3-6 나이 저울",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_6_sia": {
+   "file": "c3_6_sia.webp",
+   "page": "03_body.html",
+   "part": "3-6 나이 저울",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c3_6_moa": {
+   "file": "c3_6_moa.webp",
+   "page": "03_body.html",
+   "part": "3-6 나이 저울",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_04": {
+   "file": "cover_04.webp",
+   "page": "04_hand.html",
+   "part": "4부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c4_1_teacher": {
+   "file": "c4_1_teacher.webp",
+   "page": "04_hand.html",
+   "part": "4-1 손은 손바닥 상자에서 시작한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_1_haru": {
+   "file": "c4_1_haru.webp",
+   "page": "04_hand.html",
+   "part": "4-1 손은 손바닥 상자에서 시작한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_1_sia": {
+   "file": "c4_1_sia.webp",
+   "page": "04_hand.html",
+   "part": "4-1 손은 손바닥 상자에서 시작한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_1_moa": {
+   "file": "c4_1_moa.webp",
+   "page": "04_hand.html",
+   "part": "4-1 손은 손바닥 상자에서 시작한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_2_teacher": {
+   "file": "c4_2_teacher.webp",
+   "page": "04_hand.html",
+   "part": "4-2 손가락은 세 마디가 함께 굽어 주먹이 된다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_2_haru": {
+   "file": "c4_2_haru.webp",
+   "page": "04_hand.html",
+   "part": "4-2 손가락은 세 마디가 함께 굽어 주먹이 된다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_2_sia": {
+   "file": "c4_2_sia.webp",
+   "page": "04_hand.html",
+   "part": "4-2 손가락은 세 마디가 함께 굽어 주먹이 된다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_2_moa": {
+   "file": "c4_2_moa.webp",
+   "page": "04_hand.html",
+   "part": "4-2 손가락은 세 마디가 함께 굽어 주먹이 된다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_3_teacher": {
+   "file": "c4_3_teacher.webp",
+   "page": "04_hand.html",
+   "part": "4-3 손목을 돌리면 손등이 cos만큼 보인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_3_haru": {
+   "file": "c4_3_haru.webp",
+   "page": "04_hand.html",
+   "part": "4-3 손목을 돌리면 손등이 cos만큼 보인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_3_sia": {
+   "file": "c4_3_sia.webp",
+   "page": "04_hand.html",
+   "part": "4-3 손목을 돌리면 손등이 cos만큼 보인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_3_moa": {
+   "file": "c4_3_moa.webp",
+   "page": "04_hand.html",
+   "part": "4-3 손목을 돌리면 손등이 cos만큼 보인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_4_teacher": {
+   "file": "c4_4_teacher.webp",
+   "page": "04_hand.html",
+   "part": "4-4 손 포즈 열두 가지",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_4_haru": {
+   "file": "c4_4_haru.webp",
+   "page": "04_hand.html",
+   "part": "4-4 손 포즈 열두 가지",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_4_sia": {
+   "file": "c4_4_sia.webp",
+   "page": "04_hand.html",
+   "part": "4-4 손 포즈 열두 가지",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c4_4_moa": {
+   "file": "c4_4_moa.webp",
+   "page": "04_hand.html",
+   "part": "4-4 손 포즈 열두 가지",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_05": {
+   "file": "cover_05.webp",
+   "page": "05_clothes.html",
+   "part": "5부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c5_1_teacher": {
+   "file": "c5_1_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-1 셔츠는 어깨에 걸리고, 남는 천만큼 내려온다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_1_haru": {
+   "file": "c5_1_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-1 셔츠는 어깨에 걸리고, 남는 천만큼 내려온다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_1_sia": {
+   "file": "c5_1_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-1 셔츠는 어깨에 걸리고, 남는 천만큼 내려온다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_1_moa": {
+   "file": "c5_1_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-1 셔츠는 어깨에 걸리고, 남는 천만큼 내려온다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_2_teacher": {
+   "file": "c5_2_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-2 재킷과 넥타이",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_2_haru": {
+   "file": "c5_2_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-2 재킷과 넥타이",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_2_sia": {
+   "file": "c5_2_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-2 재킷과 넥타이",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_2_moa": {
+   "file": "c5_2_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-2 재킷과 넥타이",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_3_teacher": {
+   "file": "c5_3_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-3 큰 깃은 어깨 너비와 비교해 크기를 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_3_haru": {
+   "file": "c5_3_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-3 큰 깃은 어깨 너비와 비교해 크기를 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_3_sia": {
+   "file": "c5_3_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-3 큰 깃은 어깨 너비와 비교해 크기를 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_3_moa": {
+   "file": "c5_3_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-3 큰 깃은 어깨 너비와 비교해 크기를 정한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_4_teacher": {
+   "file": "c5_4_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-4 치마·양말·신발의 끝선은 간격으로 리듬을 만든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_4_haru": {
+   "file": "c5_4_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-4 치마·양말·신발의 끝선은 간격으로 리듬을 만든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_4_sia": {
+   "file": "c5_4_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-4 치마·양말·신발의 끝선은 간격으로 리듬을 만든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_4_moa": {
+   "file": "c5_4_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-4 치마·양말·신발의 끝선은 간격으로 리듬을 만든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_5_teacher": {
+   "file": "c5_5_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-5 겹쳐 입을수록 바깥 옷은 두께만큼 커진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_5_haru": {
+   "file": "c5_5_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-5 겹쳐 입을수록 바깥 옷은 두께만큼 커진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_5_sia": {
+   "file": "c5_5_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-5 겹쳐 입을수록 바깥 옷은 두께만큼 커진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_5_moa": {
+   "file": "c5_5_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-5 겹쳐 입을수록 바깥 옷은 두께만큼 커진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_6_teacher": {
+   "file": "c5_6_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-6 큰 코트는 어깨가 내려오고 소매가 손등을 덮는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_6_haru": {
+   "file": "c5_6_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-6 큰 코트는 어깨가 내려오고 소매가 손등을 덮는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_6_sia": {
+   "file": "c5_6_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-6 큰 코트는 어깨가 내려오고 소매가 손등을 덮는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_6_moa": {
+   "file": "c5_6_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-6 큰 코트는 어깨가 내려오고 소매가 손등을 덮는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_7_teacher": {
+   "file": "c5_7_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-7 점퍼스커트는 어깨끈에, 볼레로는 허리 위에서 끝난다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_7_haru": {
+   "file": "c5_7_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-7 점퍼스커트는 어깨끈에, 볼레로는 허리 위에서 끝난다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_7_sia": {
+   "file": "c5_7_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-7 점퍼스커트는 어깨끈에, 볼레로는 허리 위에서 끝난다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_7_moa": {
+   "file": "c5_7_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-7 점퍼스커트는 어깨끈에, 볼레로는 허리 위에서 끝난다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_8_teacher": {
+   "file": "c5_8_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-8 메이드복은 긴 치마 위 앞치마, 앞치마가 치마보다 짧다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_8_haru": {
+   "file": "c5_8_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-8 메이드복은 긴 치마 위 앞치마, 앞치마가 치마보다 짧다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_8_sia": {
+   "file": "c5_8_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-8 메이드복은 긴 치마 위 앞치마, 앞치마가 치마보다 짧다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_8_moa": {
+   "file": "c5_8_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-8 메이드복은 긴 치마 위 앞치마, 앞치마가 치마보다 짧다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_9_teacher": {
+   "file": "c5_9_teacher.webp",
+   "page": "05_clothes.html",
+   "part": "5-9 옷 주름은 네 가지 힘",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_9_haru": {
+   "file": "c5_9_haru.webp",
+   "page": "05_clothes.html",
+   "part": "5-9 옷 주름은 네 가지 힘",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_9_sia": {
+   "file": "c5_9_sia.webp",
+   "page": "05_clothes.html",
+   "part": "5-9 옷 주름은 네 가지 힘",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c5_9_moa": {
+   "file": "c5_9_moa.webp",
+   "page": "05_clothes.html",
+   "part": "5-9 옷 주름은 네 가지 힘",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_06": {
+   "file": "cover_06.webp",
+   "page": "06_gesture.html",
+   "part": "6부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "c6_1_teacher": {
+   "file": "c6_1_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-1 머리를 묶으면 팔꿈치가 어깨보다 높이 오른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_1_haru": {
+   "file": "c6_1_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-1 머리를 묶으면 팔꿈치가 어깨보다 높이 오른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_1_sia": {
+   "file": "c6_1_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-1 머리를 묶으면 팔꿈치가 어깨보다 높이 오른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_1_moa": {
+   "file": "c6_1_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-1 머리를 묶으면 팔꿈치가 어깨보다 높이 오른다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_2_teacher": {
+   "file": "c6_2_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-2 머리를 귀에 걸 때 고개는 손 쪽으로 기운다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_2_haru": {
+   "file": "c6_2_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-2 머리를 귀에 걸 때 고개는 손 쪽으로 기운다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_2_sia": {
+   "file": "c6_2_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-2 머리를 귀에 걸 때 고개는 손 쪽으로 기운다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_2_moa": {
+   "file": "c6_2_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-2 머리를 귀에 걸 때 고개는 손 쪽으로 기운다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_3_teacher": {
+   "file": "c6_3_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-3 안경을 벗을 때는 다리를 잡고, 눈이 가늘어진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_3_haru": {
+   "file": "c6_3_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-3 안경을 벗을 때는 다리를 잡고, 눈이 가늘어진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_3_sia": {
+   "file": "c6_3_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-3 안경을 벗을 때는 다리를 잡고, 눈이 가늘어진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_3_moa": {
+   "file": "c6_3_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-3 안경을 벗을 때는 다리를 잡고, 눈이 가늘어진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_3_doctor": {
+   "file": "c6_3_doctor.webp",
+   "page": "06_gesture.html",
+   "part": "6-3 안경을 벗을 때는 다리를 잡고, 눈이 가늘어진다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_4_teacher": {
+   "file": "c6_4_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-4 뒤돌아보기는 목·몸통·골반이 각도를 나눠 맡는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_4_haru": {
+   "file": "c6_4_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-4 뒤돌아보기는 목·몸통·골반이 각도를 나눠 맡는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_4_sia": {
+   "file": "c6_4_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-4 뒤돌아보기는 목·몸통·골반이 각도를 나눠 맡는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_4_moa": {
+   "file": "c6_4_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-4 뒤돌아보기는 목·몸통·골반이 각도를 나눠 맡는다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_5_teacher": {
+   "file": "c6_5_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-5 걸을 때 팔은 다리와 반대로 흔들린다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_5_haru": {
+   "file": "c6_5_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-5 걸을 때 팔은 다리와 반대로 흔들린다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_5_sia": {
+   "file": "c6_5_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-5 걸을 때 팔은 다리와 반대로 흔들린다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_5_moa": {
+   "file": "c6_5_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-5 걸을 때 팔은 다리와 반대로 흔들린다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_6_teacher": {
+   "file": "c6_6_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-6 휴대폰을 볼 때 고개와 눈이 각도를 나눠 숙인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_6_haru": {
+   "file": "c6_6_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-6 휴대폰을 볼 때 고개와 눈이 각도를 나눠 숙인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_6_sia": {
+   "file": "c6_6_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-6 휴대폰을 볼 때 고개와 눈이 각도를 나눠 숙인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_6_moa": {
+   "file": "c6_6_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-6 휴대폰을 볼 때 고개와 눈이 각도를 나눠 숙인다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_7_teacher": {
+   "file": "c6_7_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-7 손잡이를 잡으면 기운 몸을 팔이 받친다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_7_haru": {
+   "file": "c6_7_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-7 손잡이를 잡으면 기운 몸을 팔이 받친다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_7_sia": {
+   "file": "c6_7_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-7 손잡이를 잡으면 기운 몸을 팔이 받친다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_7_moa": {
+   "file": "c6_7_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-7 손잡이를 잡으면 기운 몸을 팔이 받친다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_8_teacher": {
+   "file": "c6_8_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-8 한 발로 설 때 무게 중심은 서 있는 발 위에 있어야 한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_8_haru": {
+   "file": "c6_8_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-8 한 발로 설 때 무게 중심은 서 있는 발 위에 있어야 한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_8_sia": {
+   "file": "c6_8_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-8 한 발로 설 때 무게 중심은 서 있는 발 위에 있어야 한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_8_moa": {
+   "file": "c6_8_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-8 한 발로 설 때 무게 중심은 서 있는 발 위에 있어야 한다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_9_teacher": {
+   "file": "c6_9_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-9 바람은 머리카락·코트·리본을 모두 같은 쪽으로 민다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_9_haru": {
+   "file": "c6_9_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-9 바람은 머리카락·코트·리본을 모두 같은 쪽으로 민다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_9_sia": {
+   "file": "c6_9_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-9 바람은 머리카락·코트·리본을 모두 같은 쪽으로 민다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_9_moa": {
+   "file": "c6_9_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-9 바람은 머리카락·코트·리본을 모두 같은 쪽으로 민다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_10_teacher": {
+   "file": "c6_10_teacher.webp",
+   "page": "06_gesture.html",
+   "part": "6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_10_haru": {
+   "file": "c6_10_haru.webp",
+   "page": "06_gesture.html",
+   "part": "6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_10_sia": {
+   "file": "c6_10_sia.webp",
+   "page": "06_gesture.html",
+   "part": "6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "c6_10_moa": {
+   "file": "c6_10_moa.webp",
+   "page": "06_gesture.html",
+   "part": "6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다",
+   "style": "anime",
+   "status": "pending"
+  },
+  "cover_07": {
+   "file": "cover_07.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_09": {
+   "file": "cover_09.webp",
+   "page": "09_rules.html",
+   "part": "9부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_index": {
+   "file": "cover_index.webp",
+   "page": "index.html",
+   "part": "목차 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_08": {
+   "file": "cover_08.webp",
+   "page": "practice/index.html",
+   "part": "8부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "fail_1": {
+   "file": "fail_1.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 1 · 무릎까지 내려오는 팔",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_2": {
+   "file": "fail_2.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 2 · 돌린 얼굴에 정면 눈",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_3": {
+   "file": "fail_3.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 3 · 다른 곳을 보는 두 눈",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_4": {
+   "file": "fail_4.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 4 · 오른쪽으로 간 리본",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_5": {
+   "file": "fail_5.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 5 · 여섯 손가락",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_6": {
+   "file": "fail_6.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 6 · 조끼 위로 나온 넥타이",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_7": {
+   "file": "fail_7.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 7 · 넘어질 듯한 한 발 서기",
+   "style": "anime",
+   "status": "pending"
+  },
+  "fail_8": {
+   "file": "fail_8.webp",
+   "page": "07_failure_lab.html",
+   "part": "7부 실패 8 · 바람이 두 개",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m1_1b": {
+   "file": "m1_1b.webp",
+   "page": "01_face.html",
+   "part": "1부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m1_2b": {
+   "file": "m1_2b.webp",
+   "page": "01_face.html",
+   "part": "1부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m2_1b": {
+   "file": "m2_1b.webp",
+   "page": "02_hair.html",
+   "part": "2부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m2_2b": {
+   "file": "m2_2b.webp",
+   "page": "02_hair.html",
+   "part": "2부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m3_1b": {
+   "file": "m3_1b.webp",
+   "page": "03_body.html",
+   "part": "3부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m3_2b": {
+   "file": "m3_2b.webp",
+   "page": "03_body.html",
+   "part": "3부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m4_1b": {
+   "file": "m4_1b.webp",
+   "page": "04_hand.html",
+   "part": "4부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m4_2b": {
+   "file": "m4_2b.webp",
+   "page": "04_hand.html",
+   "part": "4부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m5_1b": {
+   "file": "m5_1b.webp",
+   "page": "05_clothes.html",
+   "part": "5부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m5_2b": {
+   "file": "m5_2b.webp",
+   "page": "05_clothes.html",
+   "part": "5부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m6_1b": {
+   "file": "m6_1b.webp",
+   "page": "06_gesture.html",
+   "part": "6부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m6_2b": {
+   "file": "m6_2b.webp",
+   "page": "06_gesture.html",
+   "part": "6부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m9_1a": {
+   "file": "m9_1a.webp",
+   "page": "09_rules.html",
+   "part": "9부 직접 만들기 A",
+   "style": "anime",
+   "status": "pending"
+  },
+  "m9_1b": {
+   "file": "m9_1b.webp",
+   "page": "09_rules.html",
+   "part": "9부 직접 만들기 B",
+   "style": "anime",
+   "status": "pending"
+  }
+ }
+}
