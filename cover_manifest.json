@@ -3,8 +3,7 @@
  "date": "2026-12-05",
  "total": 209,
  "status": {
-  "ready": 203,
-  "pending": 6
+  "ready": 209
  },
  "images": {
   "ref_croquis_teacher": {
@@ -1279,42 +1278,42 @@
    "page": "09_rules.html",
    "part": "9부 런웨이 1세트(카드 그대로)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "rw_s1_sia": {
    "file": "rw_s1_sia.webp",
    "page": "09_rules.html",
    "part": "9부 런웨이 1세트(카드 그대로)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "rw_s1_moa": {
    "file": "rw_s1_moa.webp",
    "page": "09_rules.html",
    "part": "9부 런웨이 1세트(카드 그대로)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "rw_s2_haru": {
    "file": "rw_s2_haru.webp",
    "page": "09_rules.html",
    "part": "9부 런웨이 2세트(보강판)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "rw_s2_sia": {
    "file": "rw_s2_sia.webp",
    "page": "09_rules.html",
    "part": "9부 런웨이 2세트(보강판)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "rw_s2_moa": {
    "file": "rw_s2_moa.webp",
    "page": "09_rules.html",
    "part": "9부 런웨이 2세트(보강판)",
    "style": "anime",
-   "status": "pending"
+   "status": "ready"
   },
   "cover_index": {
    "file": "cover_index.webp",

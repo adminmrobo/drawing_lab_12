@@ -64,10 +64,29 @@ COVER = ("Website top cover illustration, wide 16:9.\n16-bit RPG style pixel art
          "Left side: the Professor (adult man, dark hair with a white streak, thick eyebrows, round glasses), a boxy CRT-monitor robot and a small fruit-fly researcher watching.\n"
          "Faces and hands in the central safe area. No text, letters, numbers or logos. All people are adults; modest clothing; not resembling any famous character.")
 
-# 그림을 받은 뒤 채운다: JUDGING[st][m] = {"rules": ["o"|"~"|"x"]*3, "fixed": .., "base": ..}
-JUDGING = {}
-COMMENTS = {}   # {"x1": "...", "x2": "...", "x3": "...", "teacher": "..."}
-ACTUAL = {}     # 그림 설명 {key: "..."}
+# 2026-12-05 실제 그림을 보고 채운 심사 결과
+JUDGING = {
+ "s1": {"haru": {"rules": ["~", "o", "~"], "fixed": "o", "base": "o"},
+        "sia": {"rules": ["o", "~", "~"], "fixed": "o", "base": "o"},
+        "moa": {"rules": ["o", "~", "o"], "fixed": "o", "base": "o"}},
+ "s2": {"haru": {"rules": ["~", "o", "o"], "fixed": "o", "base": "o"},
+        "sia": {"rules": ["o", "o", "o"], "fixed": "o", "base": "o"},
+        "moa": {"rules": ["o", "o", "o"], "fixed": "o", "base": "o"}},
+}
+COMMENTS = {
+ "x1": "닮음: 두 세트 모두 하루의 번 두 개와 남색 줄, 시아의 장식 없는 흑발, 모아의 왼쪽 리본을 지켰습니다. 다만 시아는 요청한 검은 드레스 대신 설정 시트의 메이드풍 옷으로 나왔습니다.",
+ "x2": "원리: 2세트에서 시아의 반대 팔다리와 한 방향 바람, 모아의 블라우스–카디건–코트 겹침이 또렷해졌습니다. 하루의 '고개 30°'는 두 세트 모두 약합니다.",
+ "x3": "자연스러움: 두 세트의 차이는 크지 않습니다. 2세트 시아의 걸음과 머리카락 흐름이 조금 더 자연스럽습니다.",
+ "teacher": "놓친 규칙은 하루 1번입니다. 숫자로 '30°'를 적어도 정면을 보는 모델 포즈의 습관이 이겼어요. 이런 줄은 부분 수정으로 고개만 다시 돌리세요.",
+}
+ACTUAL = {
+ "rw_s1_haru": "하루 1세트 — 런웨이 끝에서 한 손을 허리에 올린 전신. 고개는 거의 정면이고, 다른 손은 손가락이 일부만 보입니다",
+ "rw_s2_haru": "하루 2세트 — 같은 자세. 고개가 조금 돌았지만 30°에는 못 미치고, 편 손의 다섯 손가락이 보입니다",
+ "rw_s1_sia": "시아 1세트 — 런웨이를 걸어오는 전신(메이드풍 옷). 머리카락이 양쪽으로 퍼져 바람 방향이 하나로 읽히지 않습니다",
+ "rw_s2_sia": "시아 2세트 — 오른팔이 앞, 왼다리가 앞인 걸음. 머리카락이 화면 오른쪽으로 날립니다",
+ "rw_s1_moa": "모아 1세트 — 오른쪽 어깨 너머로 돌아보며 걷는 전신. 코트와 블라우스는 보이지만 카디건은 거의 가려졌습니다",
+ "rw_s2_moa": "모아 2세트 — 같은 자세. 블라우스 깃과 소매, 카디건, 코트의 겹침이 보이고 리본은 왼쪽 귀 위에 있습니다",
+}
 MARK = {"o": ("○", 2), "~": ("△", 1), "x": ("×", 0)}
 
 def score(j):
