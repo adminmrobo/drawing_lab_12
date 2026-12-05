@@ -107,16 +107,28 @@ def build_all():
             A = PROMPTS[t["key"]]
             add(t["b_key"], no, f"{no}부 직접 만들기 B", f"B — {t['b_title'].split(': ', 1)[-1]} ({A[3]})", A[4] + f"\nSame image. Change only: {t['change']}", "anime", WHO_OF[t["key"]], conv=CONV_OF[t["key"]])
 
-# 모아의 치마 길이를 고정하고 싶을 때 요청문 끝에 덧붙이는 문장(현재 쓰지 않음)
-REGEN = []  # 2026-12-05: 기준선은 "19세 성인물 미만"으로 확인. 1차 결과 9장(모아 치마가 요청보다 짧음)도 그대로 싣는다
-MOA_FIX = ("\nClothing override for Moa (required): her skirt must be mid-calf length or longer, well below the knees, in every view; "
-           "dark opaque tights and low ankle boots; no white socks, no loafers, no plaid bow tie (use a plain cream ribbon at the collar); "
-           "adult office style, clearly not a school uniform. When she lifts a leg, the long skirt still covers her knees.")
+# 2026-12-05 1차 결과에서 모아 9장이 요청한 옷 대신 참고 그림의 옷(무릎 위 치마·흰 양말·로퍼)을 따라 나왔다.
+# 기준선은 '19세 성인물 미만'(성인 비율, 노출 없음)으로 완화해 두고, 요청한 옷과 장면을 먼저 따르라는 문장만 덧붙여 다시 요청한다.
+REGEN = ["c2_2_moa", "c5_4_moa", "c5_6_moa", "c5_7_moa", "c5_8_moa", "c6_8_moa", "c6_9_moa", "fail_7", "m5_2b"]
+OUTFIT_FIRST = ("\nPriority (required): follow the clothing and the pose written in THIS request first. "
+                "Take only Moa's face, hair, white frilled headband and the white ribbon over her LEFT ear from the reference images; "
+                "do not copy the outfit drawn in the reference images. She is an adult woman in her twenties, natural adult proportions, modest clothing.")
+FIX = {
+ "c2_2_moa": "Outfit: camel knit cardigan over a white blouse and a brown skirt that ends below the knees.",
+ "c5_4_moa": "Outfit: simple blouse and a pleated or A-line skirt whose hem is clearly BELOW the knees, crew socks and loafers, so three horizontal lines read on the legs: skirt hem, sock tops, shoes. No apron.",
+ "c5_6_moa": "Outfit: long oversized wool coat over a blouse and a below-the-knee skirt; dropped shoulder seams; sleeves covering part of the back of the hands. No apron.",
+ "c5_7_moa": "Outfit: knee-length jumper skirt (pinafore dress with shoulder straps) over a long-sleeved blouse, plus a short cropped bolero that ends above the waistline. No cardigan, no apron.",
+ "c5_8_moa": "Outfit: classic maid outfit with a long-sleeved dark dress whose skirt reaches mid-calf, a shorter white apron and a white frilled headdress.",
+ "c6_8_moa": "Outfit: cardigan, blouse and a below-the-knee skirt. Pose: standing on one leg tying the shoelace of the raised foot, body balanced over the standing foot.",
+ "c6_9_moa": "Outfit: long coat over a blouse and a below-the-knee skirt. Wind from the viewer's left: hair, coat hem and ribbon all blow to the right.",
+ "fail_7": "Outfit: cardigan, blouse and a below-the-knee skirt. Pose (intentional error, must be visible): her whole upper body leans strongly toward the RAISED leg, the standing leg tilted, clearly off balance as if about to fall.",
+ "m5_2b": "For this comparison: the coat now fits snugly (shoulder seams on the shoulders, sleeves ending at the wrists) and her whole body is drawn wider instead; skirt below the knees.",
+}
 
 build_all()
 for _k in REGEN:
     _v = PROMPTS[_k]
-    PROMPTS[_k] = _v[:4] + (_v[4] + MOA_FIX,) + _v[5:]
+    PROMPTS[_k] = _v[:4] + (_v[4] + "\n" + FIX[_k] + OUTFIT_FIRST,) + _v[5:]
 
 if __name__ == "__main__":
     D = os.path.join(ROOT, "docs", "image_requests")

@@ -126,6 +126,8 @@ Outfit: camel knit cardigan over a white blouse, brown below-the-knee skirt (unl
 Scene: Hair turnaround sheet: three small upper-body views of the same person (front, side, back) standing side by side; the hair ends at exactly the same height in all three views; plain white background.
 Background: plain white studio background, soft even light, small contact shadow under the feet if feet are visible.
 Rules: All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man. Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger. No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts. When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings). No school uniforms and no school clothing words; describe lab outfits instead. Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length. Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions. Not resembling any real person or famous character; no text, numbers or logos in the image.
+Outfit: camel knit cardigan over a white blouse and a brown skirt that ends below the knees.
+Priority (required): follow the clothing and the pose written in THIS request first. Take only Moa's face, hair, white frilled headband and the white ribbon over her LEFT ear from the reference images; do not copy the outfit drawn in the reference images. She is an adult woman in her twenties, natural adult proportions, modest clothing.
 ```
 
 ## c2_3_teacher.webp
