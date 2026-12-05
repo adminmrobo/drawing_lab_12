@@ -107,7 +107,16 @@ def build_all():
             A = PROMPTS[t["key"]]
             add(t["b_key"], no, f"{no}부 직접 만들기 B", f"B — {t['b_title'].split(': ', 1)[-1]} ({A[3]})", A[4] + f"\nSame image. Change only: {t['change']}", "anime", WHO_OF[t["key"]], conv=CONV_OF[t["key"]])
 
+# 2026-12-05 1차 결과에서 모아의 치마가 무릎 위로 짧아지고 흰 양말·로퍼·체크 리본으로 학교 옷처럼 나와 기준선을 어긴 그림. 아래 문장을 덧붙여 다시 요청한다.
+REGEN = ["c2_2_moa", "c5_4_moa", "c5_6_moa", "c5_7_moa", "c5_8_moa", "c6_8_moa", "c6_9_moa", "fail_7", "m5_2b"]
+MOA_FIX = ("\nClothing override for Moa (required): her skirt must be mid-calf length or longer, well below the knees, in every view; "
+           "dark opaque tights and low ankle boots; no white socks, no loafers, no plaid bow tie (use a plain cream ribbon at the collar); "
+           "adult office style, clearly not a school uniform. When she lifts a leg, the long skirt still covers her knees.")
+
 build_all()
+for _k in REGEN:
+    _v = PROMPTS[_k]
+    PROMPTS[_k] = _v[:4] + (_v[4] + MOA_FIX,) + _v[5:]
 
 if __name__ == "__main__":
     D = os.path.join(ROOT, "docs", "image_requests")

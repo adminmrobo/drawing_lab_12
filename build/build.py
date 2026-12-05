@@ -11,7 +11,7 @@ from content_p6 import P6
 from content_tail import P7, P9, FLOW, CAST_NOTE
 import model
 from content_make import MAKE
-from make_requests import PROMPTS, CONV_OF, ATTACH_OF, MODELS, NAME_KO, chap_keys
+from make_requests import PROMPTS, CONV_OF, ATTACH_OF, MODELS, NAME_KO, chap_keys, REGEN
 from rules import RULES_MD
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -109,7 +109,8 @@ def art(key, alt, ar="16/9", cap=None, pre="", cls=""):
     if has_img(key):
         return f'<figure class="art {cls}" data-img="{key}"><img src="{pre}assets/img/{key}.webp" alt="{E(alt)}" loading="lazy" decoding="async">{cap_html}</figure>'
     return (f'<figure class="art {cls}" data-img="{key}"><div class="ph-art" style="--ar:{ar}" role="img" aria-label="{E(alt)}">'
-            f'<b>그림 준비 중 · {key}</b><span>{E(alt)}</span></div>{cap_html}</figure>')
+            + (f'<b>다시 요청 중 · {key}</b><span>1차 결과가 교실 규칙(치마 길이·학교 옷 느낌)을 어겨 싣지 않았습니다. 문장을 고쳐 다시 요청 중입니다.</span>' if key in REGEN else f'<b>그림 준비 중 · {key}</b><span>{E(alt)}</span>')
+            + f'</div>{cap_html}</figure>')
 
 def head(title, desc, og, path, pre=""):
     return f"""<!DOCTYPE html>
