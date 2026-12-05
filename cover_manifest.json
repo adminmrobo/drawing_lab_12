@@ -3,8 +3,7 @@
  "date": "2026-12-05",
  "total": 205,
  "status": {
-  "ready": 196,
-  "regen": 9
+  "ready": 205
  },
  "images": {
   "ref_croquis_teacher": {
@@ -327,7 +326,7 @@
    "page": "02_hair.html",
    "part": "2-2 길이 세 가지는 끝이 어디에 닿는지로 적는다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c2_3_teacher": {
    "file": "c2_3_teacher.webp",
@@ -824,7 +823,7 @@
    "page": "05_clothes.html",
    "part": "5-4 치마·양말·신발의 끝선은 간격으로 리듬을 만든다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c5_5_teacher": {
    "file": "c5_5_teacher.webp",
@@ -880,7 +879,7 @@
    "page": "05_clothes.html",
    "part": "5-6 큰 코트는 어깨가 내려오고 소매가 손등을 덮는다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c5_7_teacher": {
    "file": "c5_7_teacher.webp",
@@ -908,7 +907,7 @@
    "page": "05_clothes.html",
    "part": "5-7 점퍼스커트는 어깨끈에, 볼레로는 허리 위에서 끝난다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c5_8_teacher": {
    "file": "c5_8_teacher.webp",
@@ -936,7 +935,7 @@
    "page": "05_clothes.html",
    "part": "5-8 메이드복은 긴 치마 위 앞치마, 앞치마가 치마보다 짧다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c5_9_teacher": {
    "file": "c5_9_teacher.webp",
@@ -1202,7 +1201,7 @@
    "page": "06_gesture.html",
    "part": "6-8 한 발로 설 때 무게 중심은 서 있는 발 위에 있어야 한다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c6_9_teacher": {
    "file": "c6_9_teacher.webp",
@@ -1230,7 +1229,7 @@
    "page": "06_gesture.html",
    "part": "6-9 바람은 머리카락·코트·리본을 모두 같은 쪽으로 민다",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "c6_10_teacher": {
    "file": "c6_10_teacher.webp",
@@ -1335,7 +1334,7 @@
    "page": "07_failure_lab.html",
    "part": "7부 실패 7 · 넘어질 듯한 한 발 서기",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "fail_8": {
    "file": "fail_8.webp",
@@ -1412,7 +1411,7 @@
    "page": "05_clothes.html",
    "part": "5부 직접 만들기 B",
    "style": "anime",
-   "status": "regen"
+   "status": "ready"
   },
   "m6_1b": {
    "file": "m6_1b.webp",
