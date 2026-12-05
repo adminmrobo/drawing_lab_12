@@ -152,7 +152,7 @@ P1 = dict(
        panel=dict(key="p1_angle", note="아홉 방향 가운데 하나를 고르세요", ctrl=S("yaw", "좌우", [("-45", "왼쪽 45°"), ("0", "정면"), ("45", "오른쪽 45°"), ("90", "옆얼굴 90°")], "0") + S("pitch", "위아래", [("20", "내려다보기 20°"), ("0", "눈높이"), ("-20", "올려다보기 −20°")], "20")),
        solve=["내려다보면 귀가 0.308 위로, 올려다보면 0.308 아래로 옮겨 갑니다(반지름 1).", "옆얼굴(90°)은 중심선이 윤곽까지 가서 코끝과 턱이 윤곽선이 됩니다.",
               "아홉 방향을 다 그리기 어렵다면 정면·45°·옆 세 장과 위아래 두 장부터 만듭니다."],
-       img=("같은 인물을 위에서 내려다본 각도로 그린 얼굴 — 귀가 눈보다 높이 보인다", "Head-and-shoulders portrait from a high angle, the camera looking down about 20 degrees, head turned slightly to the right; ears appear higher than the eye line, chin small, forehead large."),
+       img=("같은 인물을 위에서 내려다본 각도로 그린 얼굴 — 귀가 눈보다 높이 보인다", "Head-and-shoulders portrait from a clearly high angle: the camera is above her, looking down about 25 degrees, head turned slightly to the viewer's right. Her side hair is tucked behind the ear nearer the viewer so that ear is fully visible, and the ear sits clearly HIGHER than the eye line. More of the top of the head is visible and the chin looks short. Calm expression."),
        ai=("AI에게 '위에서 본 얼굴'을 요청했더니 눈높이 얼굴에 정수리만 보였습니다. 무엇을 바꿀까요?",
            "카메라와 결과를 함께 적습니다. 'camera above, looking down 20 degrees, ears higher than the eye line, more top of the head visible, shorter-looking chin'."),
        limit="0.9 × sin은 구를 가정한 예시입니다. 실제 귀 자리는 사람마다 다르고, 원근이 강하면 더 크게 움직입니다.",

@@ -207,7 +207,7 @@ P3 = dict(
        panel=dict(key="p3_hardsoft", note="팔꿈치를 굽혀 바깥과 안쪽 선의 차이를 보세요", ctrl=R("bend", "팔꿈치 굽힘 (°)", 0, 140, 5, 90) + CB("rubber", "곡선 하나로 그리기 (실패 모습)")),
        solve=["바깥 꼭짓점 각 = 180° − 굽힌 각. 많이 굽힐수록 뾰족해집니다.", "안쪽은 살이 겹쳐 짧은 주름선 한두 개가 생깁니다.",
               "작업에서는 단단한 곳(관절)에 꼭짓점을 먼저 찍고, 부드러운 곳(살)을 곡선으로 잇습니다."],
-       img=("크로키 착장으로 팔꿈치와 무릎을 굽힌 자세 — 관절 바깥의 각과 안쪽 주름이 보인다", "Full-body three-quarter view in plain fitted croquis wear, one elbow bent at 90 degrees and one knee bent as if stepping onto a stair; joints read angular on the outside, soft folds on the inside; adult proportions about 7 heads tall."),
+       img=("크로키 착장으로 팔꿈치와 무릎을 굽힌 자세 — 관절 바깥의 각과 안쪽 주름이 보인다", "Full-body three-quarter view in plain fitted croquis wear. Her right elbow is bent at exactly 90 degrees with the hand resting on her hip, so the pointed elbow sticks out sideways; her left elbow is bent at 90 degrees holding a sketchbook against her chest; one foot rests on a low box with the knee bent. Joints read angular on the outside, soft folds on the inside of each bend; adult proportions about 7 heads tall."),
        ai=("AI 그림의 팔이 관절 없이 휘었습니다. 어떻게 고칠까요?",
            "'arm bent at the elbow at 90 degrees, clear elbow point on the outside, forearm straight'처럼 관절과 마디를 따로 적고, 팔만 부분 수정합니다."),
        limit="꼭짓점 각 = 180° − 굽힘은 뼈를 선분으로 본 단순화입니다. 실제 관절은 살 두께에 따라 더 둥글게 보입니다.",
