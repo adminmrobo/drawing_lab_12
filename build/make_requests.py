@@ -107,7 +107,7 @@ def build_all():
             A = PROMPTS[t["key"]]
             add(t["b_key"], no, f"{no}부 직접 만들기 B", f"B — {t['b_title'].split(': ', 1)[-1]} ({A[3]})", A[4] + f"\nSame image. Change only: {t['change']}", "anime", WHO_OF[t["key"]], conv=CONV_OF[t["key"]])
 
-# 2026-12-05 1차 결과에서 모아 9장이 요청한 옷 대신 참고 그림의 옷(무릎 위 치마·흰 양말·로퍼)을 따라 나왔다.
+# 2026-12-05 1차 결과에서 모아 9장이 (2차로 다시 그려 반영 완료) 요청한 옷 대신 참고 그림의 옷(무릎 위 치마·흰 양말·로퍼)을 따라 나왔다.
 # 기준선은 '19세 성인물 미만'(성인 비율, 노출 없음)으로 완화해 두고, 요청한 옷과 장면을 먼저 따르라는 문장만 덧붙여 다시 요청한다.
 REGEN = ["c2_2_moa", "c5_4_moa", "c5_6_moa", "c5_7_moa", "c5_8_moa", "c6_8_moa", "c6_9_moa", "fail_7", "m5_2b"]
 OUTFIT_FIRST = ("\nPriority (required): follow the clothing and the pose written in THIS request first. "
