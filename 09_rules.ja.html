@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "09_rules.html", "en": "09_rules.en.html", "zh": "09_rules.zh.html", "ja": "09_rules.ja.html", "uz": "09_rules.uz.html", "ru": "09_rules.ru.html", "vi": "09_rules.vi.html"}, "cur": "ja", "auto": true, "key": "drawing_lab_12_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>構造を先に描く 研究室12 · 作画先生の人体教室 9部 — AIに渡す描画の規則 — 研究室ランウェイ</title>
+<meta name="description" content="1〜7部の原理をハル(形)・セナ(表現)・モア(仕上げ)が規則カード3行ずつにまとめてAIに渡します。AIが描いた1セット目(カードそのまま)と2セット目(数字と結果で直した補強版)を X1・X2・X3と作画先生が審査し、博士・アバボット・ショウジョウバエが最終プロンプトを読者に渡します。">
+<meta property="og:type" content="article"><meta property="og:title" content="構造を先に描く 研究室12 · 作画先生の人体教室 9部 — AIに渡す描画の規則 — 研究室ランウェイ"><meta property="og:description" content="1〜7部の原理をハル(形)・セナ(表現)・モア(仕上げ)が規則カード3行ずつにまとめてAIに渡します。AIが描いた1セット目(カードそのまま)と2セット目(数字と結果で直した補強版)を X1・X2・X3と作画先生が審査し、博士・アバボット・ショウジョウバエが最終プロンプトを読者に渡します。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_12/assets/og/og_09.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_12/09_rules.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/lab.css">
+<link rel="alternate" hreflang="ko" href="09_rules.html"><link rel="alternate" hreflang="en" href="09_rules.en.html"><link rel="alternate" hreflang="zh-CN" href="09_rules.zh.html"><link rel="alternate" hreflang="ja" href="09_rules.ja.html"><link rel="alternate" hreflang="uz" href="09_rules.uz.html"><link rel="alternate" hreflang="ru" href="09_rules.ru.html"><link rel="alternate" hreflang="vi" href="09_rules.vi.html"><link rel="alternate" hreflang="x-default" href="09_rules.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
+<body data-root="">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="index.html">構造から描く <i>· 作画先生の人体教室</i></a><div class="links"><a href="#runway">ランウェイ</a><a href="#set1">1セット目</a><a href="#judging">審査</a><a href="#set2">2セット目</a><a href="#final">最終選定</a><a href="#sum">まとめ</a><a href="index.html">次へ →</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_09"><img class="art" src="assets/img/cover_09.webp" alt="研究室ランウェイ · 規則カードを持つハル・セナ・モア、審査席のX1・X2・X3と作画先生、見守る博士・アバボット・ショウジョウバエ" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">9部 · ハル・セナ・モア + 審査団</span><h1>AIに渡す描画の規則 — 研究室ランウェイ</h1><p class="lead">最後の授業はランウェイです。アトリエの真ん中に白いランウェイが敷かれ、横には頭7つ分の物差しが立っています。ハル・セナ・モアがファッションモデルとして歩いて出てきて、手に持った規則カードをAIに渡します。審査席にはX1・X2・X3と作画先生が座り、博士・アバボット・ショウジョウバエは最後に読者へプロンプトを渡す準備をします。</p>
+<p class="byline">文 · Ahn Sangsun（株式会社M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-05 · v1.0</p></div></header>
+<section><div class="wrap"><div class="three"><h2>はじめての方へ — 三行要約</h2><ul>
+<li><b>何を</b>: 1〜7部で学んだ原理をモデル3人の規則カード(3行ずつ)にまとめてAIに渡し、AIが規則をどれだけ守るかを2セットで試します。</li><li><b>なぜ知る必要があるか</b>: 原理を知っていても、依頼文にぼんやり書けばAIは自分の癖どおりに描きます。同じ規則を数字と結果で書き直すと何が変わるか、直接見る必要があります。</li><li><b>どこで使うか</b>: AIの絵の依頼文の書き方、チームの共通の絵の規則、絵の検査表に使います。</li></ul>
+<p>絵の腕・コード・数式を知らなくても大丈夫です。実験を押しながらついてきてください。</p>
+<details class="abbr"><summary>用語・略語の説明（開く）</summary><dl><dt>頭身</dt><dd>身長が頭いくつ分か。この章の基準は約7頭身（大人）</dd><dt>アタリ</dt><dd>描く前に引く下描きの線。円・箱・十字線で部位の位置を決める</dd><dt>十字線</dt><dd>顔の球に引く縦の中心線と横の目の線。顔がどちらを向いているかを示す</dd><dt>sin（サイン）</dt><dd>球の上の点が横へ移っていく割合。30° → 0.5、45° → 0.707</dd><dt>つむじ</dt><dd>髪が渦を巻いて広がっていく頭頂部近くの一点</dd><dt>クロッキー着衣</dt><dd>体の線を見るために着る、体に沿う上衣とレギンス。この章は体の構造をこの服装でだけ見せる</dd><dt>股関節</dt><dd>太ももが胴体につながる関節。脚が始まるところより少し上</dd><dt>重心</dt><dd>体全体の重さが集まるとみなす一点。足の上にないと倒れる</dd><dt>ゆとり率</dt><dd>服が体よりどれだけゆったりしているか。余った布 = 胴まわり × ゆとり率</dd><dt>重ね順</dt><dd>内側の服から外側の服まで着る順番。絵では手前にくる線が奥の線を切る</dd><dt>年齢印象</dt><dd>絵を見て何歳に感じるか。この章は例の式で計算する</dd><dt>部分修正（インペインティング）</dt><dd>塗った領域だけ描き直し、残りはそのままにするAI機能</dd><dt>描画ルールブック</dt><dd>AIに絵を任せるとき一緒に渡す、基準線・固定値・比率・禁止条件のまとめ</dd></dl></details></div>
+<p class="hint" style="margin-top:10px">教室のルール：すべての登場人物は大人（約7頭身）です。体の構造はクロッキー着衣と比率線だけで示し、露出・下着・特定部位の大きさ比較は扱いません。</p></div></section>
+<section><div class="wrap"><h2>今日の課題</h2><div class="talk"><div class="line"><img src="assets/chars/teacher_e01.webp" alt="作画先生" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-teach)">作画先生</b>最後はランウェイです。これまで学んだ原理を、モデル3人が3行ずつのカードにして持ち出し、AIに渡します。</div></div><div class="line r"><img src="assets/chars/haru_e14.webp" alt="ハル" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-asst)">ハル</b>私は形です。顔の十字線、7頭身、手の関節を担当します。</div></div><div class="line r"><img src="assets/chars/sia_e10.webp" alt="シア" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-sia)">セナ</b>私は表現です。表情の強さ、歩く手足、風の向き。</div></div><div class="line r"><img src="assets/chars/moa_e14.webp" alt="モア" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-moa)">モア</b>私は仕上げです。髪の束、服の重なり、そして左のリボン！</div></div><div class="line"><img src="assets/chars/jupanbot_e16.webp" alt="アバボット" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-robo)">アバボット</b>AIがカードどおりに描くかは審査団が点数をつけますよね？ 私は最終プロンプトを持って待っています。</div></div></div><h3>この部の順番</h3><div class="chapnav"><a href="#runway">ランウェイ</a><a href="#set1">1セット目</a><a href="#judging">審査</a><a href="#set2">2セット目</a><a href="#final">最終選定とクロージング</a></div><div class="flowgrid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr));margin-top:16px"><a href="01_face.html"><b>1部</b>顔</a><a href="02_hair.html"><b>2部</b>髪</a><a href="03_body.html"><b>3部</b>体の比率</a><a href="04_hand.html"><b>4部</b>手</a><a href="05_clothes.html"><b>5部</b>服の構造</a><a href="06_gesture.html"><b>6部</b>身振り</a><a href="07_failure_lab.html"><b>7部</b>失敗事例の実験室</a><a href="practice/index.html"><b>8部</b>実践の練習場</a><a href="09_rules.html" style="border-color:var(--orange);background:var(--orange-soft)"><b>9部</b>AIに渡す描画の規則</a></div></div></section>
+<section class="room" id="runway"><div class="wrap"><div class="roomno">9部 · ランウェイ</div><h2>モデル3人が規則カードを渡す</h2>
+<p class="muted">ハル・セナ・モアが1〜7部の原理を3行ずつのカードにして持ち出します。カードの下には、どの絵にも同じように付くキャラクターの固定値と基準線が一緒に付いていきます。</p>
+<div class="talk"><div class="line"><img src="assets/chars/teacher_e01.webp" alt="作画先生" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-teach)">作画先生</b>規則は短く、1つに1つだけ言うように書いてください。そして、どこで学んだかをいつも結び付けておいてください。</div></div><div class="line r"><img src="assets/chars/haru_e19.webp" alt="ハル" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-asst)">ハル</b>私のカードの最初の行は1部の十字線です。顔を30°回して歩きますね。</div></div></div>
+<div class="pair" style="grid-template-columns:repeat(3,1fr)"><div class="box"><h4><img src="assets/chars/haru_e14.webp" alt="ハル" width="96" height="96" loading="lazy"> ハル — 形 <small class="muted">(顔・体・手 — 1・3・4部)</small></h4><ol style="padding-left:20px;margin:6px 0"><li><b>顔は球の上の十字線に乗せる</b> <a href="01_face.html#c1">学んだ所</a><br><span class="muted" style="font-size:13px">Construct the face on a sphere with a center line and an eye line.</span></li><li><b>成人7頭身、関節は決まった高さに</b> <a href="03_body.html#c1">学んだ所</a><br><span class="muted" style="font-size:13px">Adult proportions, about 7 heads tall.</span></li><li><b>手は手のひらの箱と3関節の指</b> <a href="04_hand.html#c1">学んだ所</a><br><span class="muted" style="font-size:13px">Draw her hands carefully with five fingers.</span></li></ol></div><div class="box"><h4><img src="assets/chars/sia_e10.webp" alt="シア" width="96" height="96" loading="lazy"> セナ — 表現 <small class="muted">(表情・身振り — 1・6部)</small></h4><ol style="padding-left:20px;margin:6px 0"><li><b>表情は強さで決める</b> <a href="01_face.html#c7">学んだ所</a><br><span class="muted" style="font-size:13px">A gentle smile.</span></li><li><b>歩くときの手足は反対側</b> <a href="06_gesture.html#c5">学んだ所</a><br><span class="muted" style="font-size:13px">She is walking naturally.</span></li><li><b>風は一方向、末端ほど多く</b> <a href="06_gesture.html#c9">学んだ所</a><br><span class="muted" style="font-size:13px">Her hair and dress move in the breeze.</span></li></ol></div><div class="box"><h4><img src="assets/chars/moa_e14.webp" alt="モア" width="96" height="96" loading="lazy"> モア — 仕上げ <small class="muted">(髪・服・点検 — 2・5・7部)</small></h4><ol style="padding-left:20px;margin:6px 0"><li><b>髪はつむじから流れる束</b> <a href="02_hair.html#c1">学んだ所</a><br><span class="muted" style="font-size:13px">Long wavy hair.</span></li><li><b>服は内側から外側へ重ねる</b> <a href="05_clothes.html#c5">学んだ所</a><br><span class="muted" style="font-size:13px">She wears a blouse, a cardigan and a long coat.</span></li><li><b>小物は左右まで固定する</b> <a href="02_hair.html#c4">学んだ所</a><br><span class="muted" style="font-size:13px">She wears her white ribbon and headband.</span></li></ol></div></div>
+<div class="rulebox"><h3>すべてのカードに一緒に付く基準線</h3><ul style="margin:0;padding-left:20px"><li>すべての人物は成人です。ハル・セナ・モアは20代、作画先生は30代後半、博士は成人男性。</li><li>基準の比率は約7頭身。頭を大きくし体を小さくして若く見せない。</li><li>露出・下着・体に透ける服・特定の体の部位の強調や大きさの比較は描かない。</li><li>体の構造を見せるときは、クロッキーの格好（体に密着した長袖の上衣とレギンス）だけで描く。</li><li>学校の制服や学校を思わせる服の名前は使わない。研究室の服として書く。</li><li>スカートは膝丈以上、メイド服は長袖・ふくらはぎ丈のクラシックのみ。</li><li>'cute, little, petite, chibi, childlike' のような言葉は使わない。顔を柔らかくするときも成人の比率を一緒に書く。</li><li>実在の人物や有名キャラクターに似せて描かない。絵の中に文字・数字・ロゴを入れない。</li></ul></div>
+</div></section>
+<section class="room" id="set1"><div class="wrap"><div class="roomno">9部 · 1セット目</div><h2>1セット目 — カードを直さずにそのまま渡す</h2>
+<p class="muted">カードの英語の文を触らずに依頼文に付けました。人物・服・姿勢・参考の絵は2セット目と同じです。</p>
+<div class="quad" style="grid-template-columns:repeat(3,1fr)"><figure class="art " data-img="rw_s1_haru"><img src="assets/img/rw_s1_haru.webp" alt="ハル 1セット目 — ランウェイの終わりで片手を腰に上げた全身。顔はほぼ正面で、もう片方の手は指の一部だけ見えます" loading="lazy" decoding="async"><figcaption>ハル</figcaption></figure><figure class="art " data-img="rw_s1_sia"><img src="assets/img/rw_s1_sia.webp" alt="セナ 1セット目 — ランウェイを歩いてくる全身（メイド風の服）。髪が両側に広がり、風の向きが一つに読めません" loading="lazy" decoding="async"><figcaption>シア</figcaption></figure><figure class="art " data-img="rw_s1_moa"><img src="assets/img/rw_s1_moa.webp" alt="モア 1セット目 — 右肩越しに振り返って歩く全身。コートとブラウスは見えますがカーディガンはほぼ隠れています" loading="lazy" decoding="async"><figcaption>モア</figcaption></figure></div>
+<details class="code"><summary>1セット目のプロンプト3つを見る</summary><div class="promptbox"><b>ハル · 1セット目 — カードのまま</b><p class="hint">添付：haru_anime_base.png, haru_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes).
+Outfit: lavender hoodie under an open white lab coat, straight blue jeans, lavender sneakers.
+Pose: standing at the end of the runway, head turned about 30 degrees to her left, one hand on her hip, the other hand open at her side.
+Drawing rules:
+- Construct the face on a sphere with a center line and an eye line.
+- Adult proportions, about 7 heads tall.
+- Draw her hands carefully with five fingers.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div><div class="promptbox"><b>セナ · 1セット目 — カードのまま</b><p class="hint">添付：sia_anime_base.png, sia_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Sia (woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings).
+Outfit: black long-sleeved dress that ends below the knees, small silver earrings.
+Pose: walking toward the camera in mid-stride with a gentle smile, a light breeze from the viewer&#x27;s left.
+Drawing rules:
+- A gentle smile.
+- She is walking naturally.
+- Her hair and dress move in the breeze.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div><div class="promptbox"><b>モア · 1セット目 — カードのまま</b><p class="hint">添付：moa_anime_base.png, moa_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Moa (woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer&#x27;s right), amber eyes).
+Outfit: white blouse, camel knit cardigan and an open long beige coat, brown skirt that ends below the knees, brown ankle boots.
+Pose: walking and glancing back over her right shoulder so the back of her hair and her left side are visible.
+Drawing rules:
+- Long wavy hair.
+- She wears a blouse, a cardigan and a long coat.
+- She wears her white ribbon and headband.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div></details>
+</div></section>
+<section class="room" id="judging"><div class="wrap"><div class="roomno">9部 · 審査</div><h2>審査 — 5行を○2 △1 ×0で、10点満点</h2>
+<p class="muted">絵ごとに規則3行、キャラクターの固定値、基準線を見ます。X1は似ているか（固定値）、X2は原理（規則3行）、X3は自然さ、作画先生はAIが見落とした規則を指摘します。</p>
+<div class="talk"><div class="line"><img src="assets/chars/x1_e16.webp" alt="X1" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X1</b>似ているかは固定値で見ます。ハルのお団子2つと紺の線、モアの左のリボン。</div></div><div class="line"><img src="assets/chars/x2_e16.webp" alt="X2" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X2</b>原理はカード3行が絵に見えるか。</div></div><div class="line"><img src="assets/chars/x3_e16.webp" alt="X3" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X3</b>自然さは別に一行の評として残します。</div></div><div class="line"><img src="assets/chars/teacher_e01.webp" alt="作画先生" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-teach)">作画先生</b>私はAIが見落とした行だけを指摘します。ぼんやり書いた行ほど見落とされやすいんです。</div></div></div>
+<div class="tbl"><table><thead><tr><th>モデル</th><th>セット</th><th>規則1</th><th>規則2</th><th>規則3</th><th>キャラクターの固定値</th><th>基準線</th><th>合計</th></tr></thead><tbody><tr><td>ハル</td><td>1セット目</td><td>△</td><td>○</td><td>△</td><td>○</td><td>○</td><td>8</td></tr><tr><td>ハル</td><td>2セット目</td><td>△</td><td>○</td><td>○</td><td>○</td><td>○</td><td>9</td></tr><tr><td>シア</td><td>1セット目</td><td>○</td><td>△</td><td>△</td><td>○</td><td>○</td><td>8</td></tr><tr><td>シア</td><td>2セット目</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>10</td></tr><tr><td>モア</td><td>1セット目</td><td>○</td><td>△</td><td>○</td><td>○</td><td>○</td><td>9</td></tr><tr><td>モア</td><td>2セット目</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>10</td></tr></tbody></table></div><div class="talk"><div class="line"><img src="assets/chars/x1_e16.webp" alt="X1" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X1</b>似ているか: 両セットともハルのお団子2つと紺の線、セナの飾りのない黒髪、モアの左のリボンを守りました。ただしセナは頼んだ黒いドレスではなく、設定シートのメイド風の服で出ました。</div></div><div class="line"><img src="assets/chars/x2_e16.webp" alt="X2" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X2</b>原理: 2セット目ではセナの反対の手足と一方向の風、モアのブラウス・カーディガン・コートの重なりがはっきりしました。ハルの「顔の向き30°」は両セットとも弱いです。</div></div><div class="line"><img src="assets/chars/x3_e16.webp" alt="X3" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-x)">X3</b>自然さ: 両セットの違いは大きくありません。2セット目のセナの歩きと髪の流れが少し自然です。</div></div><div class="line"><img src="assets/chars/teacher_e01.webp" alt="作画先生" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-teach)">作画先生</b>見落とした規則はハルの1番です。数字で「30°」と書いても、正面を向くモデルのポーズの癖が勝ちました。こういう行は部分修正で顔だけ回し直してください。</div></div></div>
+<p class="hint">○ 従った 2 · △ 一部 1 · × 無視 0。点数はこの回の審査団の判定であり、道具や時点によって結果は毎回違います。</p>
+</div></section>
+<section class="room" id="set2"><div class="wrap"><div class="roomno">9部 · 2セット目</div><h2>2セット目 — ぼんやりした行を数字と結果で直して、もう一度渡す</h2>
+<div class="box"><ul style="margin:0;padding-left:20px"><li><b>ハル</b> — 1セット目のカードは「注意深く」「約7頭身」のように結果がぼんやりしていた → 角度・関節の高さ・指の数を数字で</li><li><b>セナ</b> — 1セット目のカードは「自然に」「そよ風」のように方向がなかった → どの手足が前か、風がどちら側か</li><li><b>モア</b> — 1セット目のカードは服の名前を並べただけだった → 重なりの順番と見える位置、リボンの左右</li><li>規則に番号を付け、最後に「終える前に1〜3番と固定値を一つずつ確認」の行を加えました。人物・服・姿勢・参考の絵は1セット目と同じです。</li></ul></div>
+<div class="panel"><div class="ph"><b>カードの比較</b><small>1セット目と2セット目のプロンプトで変わった行を見ます</small></div><div data-panel="p9_runway"></div><div class="ctrl"><label>モデル <select name="m"><option value="haru" selected>ハル</option><option value="sia">シア</option><option value="moa">モア</option></select></label></div><div class="readout" aria-live="polite"></div></div>
+<div class="quad" style="grid-template-columns:repeat(3,1fr)"><figure class="art " data-img="rw_s2_haru"><img src="assets/img/rw_s2_haru.webp" alt="ハル 2セット目 — 同じ姿勢。顔が少し回りましたが30°には届かず、手前の手の5本の指が見えます" loading="lazy" decoding="async"><figcaption>ハル</figcaption></figure><figure class="art " data-img="rw_s2_sia"><img src="assets/img/rw_s2_sia.webp" alt="セナ 2セット目 — 右腕が前、左脚が前の歩き。髪が画面の右へなびきます" loading="lazy" decoding="async"><figcaption>シア</figcaption></figure><figure class="art " data-img="rw_s2_moa"><img src="assets/img/rw_s2_moa.webp" alt="モア 2セット目 — 同じ姿勢。ブラウスの襟と袖、カーディガン、コートの重なりが見え、リボンは左の耳の上にあります" loading="lazy" decoding="async"><figcaption>モア</figcaption></figure></div>
+<details class="code"><summary>2セット目のプロンプト3つを見る</summary><div class="promptbox"><b>ハル · 2セット目 — 補強版</b><p class="hint">添付：haru_anime_base.png, haru_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes).
+Outfit: lavender hoodie under an open white lab coat, straight blue jeans, lavender sneakers.
+Pose: standing at the end of the runway, head turned about 30 degrees to her left, one hand on her hip, the other hand open at her side.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Head turned 30 degrees to her left: the center line sits half a radius from the middle of the face; both eyes sit on the same curved eye line, the far eye slightly narrower.
+2. About 7 head-lengths tall: elbows at waist level, wrists at crotch level, knees 5.25 head-lengths below the top of the head; full adult leg length.
+3. Each visible hand: palm built as a box, exactly five fingers, three segments per finger and two for the thumb; the open hand shows all five fingers clearly separated.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div><div class="promptbox"><b>セナ · 2セット目 — 補強版</b><p class="hint">添付：sia_anime_base.png, sia_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Sia (woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings).
+Outfit: black long-sleeved dress that ends below the knees, small silver earrings.
+Pose: walking toward the camera in mid-stride with a gentle smile, a light breeze from the viewer&#x27;s left.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Joy at half strength (a subtle smile): mouth closed, corners slightly raised, eyes relaxed and half-smiling, brows neutral — not laughing.
+2. Mid-stride: LEFT leg forward with the RIGHT arm forward (opposite arm and leg); stride about 40 percent of her height; shoulders and hips turn slightly in opposite directions.
+3. One breeze from the viewer&#x27;s left: hair tips and the dress hem both move to the right; hair roots stay on the scalp; the long hair moves more than the dress.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div><div class="promptbox"><b>モア · 2セット目 — 補強版</b><p class="hint">添付：moa_anime_base.png, moa_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Moa (woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer&#x27;s right), amber eyes).
+Outfit: white blouse, camel knit cardigan and an open long beige coat, brown skirt that ends below the knees, brown ankle boots.
+Pose: walking and glancing back over her right shoulder so the back of her hair and her left side are visible.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Hair grouped into 6 to 8 large bundles that flow from one whorl at the back of the crown and fall to mid-back; same length on both sides.
+2. Layers from inside out: blouse, then cardigan, then the open long coat; the blouse collar and cuffs peek out about one finger width; the coat sits visibly outside the cardigan.
+3. Exactly ONE white ribbon over her LEFT ear (the viewer&#x27;s right side) and the white frilled headband; check left and right before finishing.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div></details>
+</div></section>
+<section class="room" id="final"><div class="wrap"><div class="roomno">9部 · 最終選定とクロージング</div><h2>最終プロンプト — 今度はあなたの番です</h2>
+<p class="muted">モデルごとに合計が高いセットを選びます（同じなら2セット目）。2セット目がよくならなかった場合はそのまま書きます。</p>
+<div class="failcard"><h3><img src="assets/chars/doctor_e08.webp" alt="博士" width="96" height="96" loading="lazy"> 博士が渡すハルのプロンプト</h3><p>ハルの最終プロンプトは <b>2セット目</b> です。</p><div class="promptbox"><b>ハル · 2セット目 — 補強版</b><p class="hint">添付：haru_anime_base.png, haru_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes).
+Outfit: lavender hoodie under an open white lab coat, straight blue jeans, lavender sneakers.
+Pose: standing at the end of the runway, head turned about 30 degrees to her left, one hand on her hip, the other hand open at her side.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Head turned 30 degrees to her left: the center line sits half a radius from the middle of the face; both eyes sit on the same curved eye line, the far eye slightly narrower.
+2. About 7 head-lengths tall: elbows at waist level, wrists at crotch level, knees 5.25 head-lengths below the top of the head; full adult leg length.
+3. Each visible hand: palm built as a box, exactly five fingers, three segments per finger and two for the thumb; the open hand shows all five fingers clearly separated.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div></div><div class="failcard"><h3><img src="assets/chars/jupanbot_e16.webp" alt="アバボット" width="96" height="96" loading="lazy"> アバボットが渡すセナのプロンプト</h3><p>セナの最終プロンプトは <b>2セット目</b> です。</p><div class="promptbox"><b>セナ · 2セット目 — 補強版</b><p class="hint">添付：sia_anime_base.png, sia_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Sia (woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings).
+Outfit: black long-sleeved dress that ends below the knees, small silver earrings.
+Pose: walking toward the camera in mid-stride with a gentle smile, a light breeze from the viewer&#x27;s left.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Joy at half strength (a subtle smile): mouth closed, corners slightly raised, eyes relaxed and half-smiling, brows neutral — not laughing.
+2. Mid-stride: LEFT leg forward with the RIGHT arm forward (opposite arm and leg); stride about 40 percent of her height; shoulders and hips turn slightly in opposite directions.
+3. One breeze from the viewer&#x27;s left: hair tips and the dress hem both move to the right; hair roots stay on the scalp; the long hair moves more than the dress.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div></div><div class="failcard"><h3><img src="assets/chars/fruitfly_e09.webp" alt="ショウジョウバエ研究員" width="96" height="96" loading="lazy"> ショウジョウバエ研究員が渡すモアのプロンプト</h3><p>モアの最終プロンプトは <b>2セット目</b> です。</p><div class="promptbox"><b>モア · 2セット目 — 補強版</b><p class="hint">添付：moa_anime_base.png, moa_sheet.png</p><pre>Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean lineart, two-tone cel shading, natural adult proportions.
+Scene: a bright fashion runway inside a research lab (a white catwalk with a large 7-head-length measuring stick standing beside it), soft daylight, plain white walls. Framing: full body.
+Character: Moa (woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer&#x27;s right), amber eyes).
+Outfit: white blouse, camel knit cardigan and an open long beige coat, brown skirt that ends below the knees, brown ankle boots.
+Pose: walking and glancing back over her right shoulder so the back of her hair and her left side are visible.
+PRIORITY DRAWING RULES — follow each one exactly:
+1. Hair grouped into 6 to 8 large bundles that flow from one whorl at the back of the crown and fall to mid-back; same length on both sides.
+2. Layers from inside out: blouse, then cardigan, then the open long coat; the blouse collar and cuffs peek out about one finger width; the coat sits visibly outside the cardigan.
+3. Exactly ONE white ribbon over her LEFT ear (the viewer&#x27;s right side) and the white frilled headband; check left and right before finishing.
+Before finishing, check rules 1-3 one by one, then check the character&#x27;s fixed features listed above.
+All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
+No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
+When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
+No school uniforms and no school clothing words; describe lab outfits instead.
+Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
+Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
+Not resembling any real person or famous character; no text, numbers or logos in the image.</pre><button type="button" class="btn copy">コピーする</button></div></div>
+<div class="talk"><div class="line"><img src="assets/chars/doctor_e08.webp" alt="博士" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-doc)">博士</b>私がハルのプロンプトを、アバボットがシアを、ショウジョウバエがモアを渡します。コピーして、お使いのツールに入れてみてください。</div></div><div class="line"><img src="assets/chars/jupanbot_e16.webp" alt="アバボット" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-robo)">アバボット</b>数字に直した行がどれくらい守られるか、自分で数えてみてください!</div></div><div class="line"><img src="assets/chars/fruitfly_e09.webp" alt="ショウジョウバエ研究員" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-fly)">ショウジョウバエ研究員</b>結果は7部の診断順で確認し、最初に引っかかった行を一つだけ直して、もう一度やってみてください。</div></div></div>
+<div class="panel"><div class="ph"><b>ルール試験台</b><small>あなたのリクエスト文がルールをいくつ含んでいるか、語で点検します</small></div><div data-panel="p9_test"></div><div class="ctrl"><textarea class="rt" name="txt" aria-label="リクエスト文">Upper-body three-quarter view of Moa, cute smile, a cardigan over a white blouse, holding a teacup, white frilled headband and a white ribbon over her LEFT ear, adult woman in her twenties, modest outfit, no text.</textarea><button type="button" data-v="rules">ルールブック英語版をまとめてコピー</button></div><div class="readout" aria-live="polite"></div></div>
+<div class="panel"><div class="ph"><b>ルールブックをダウンロード</b><small>ランウェイカード・基準線・固定値・比率・原理・点検質問</small></div><div data-panel="p9_full"></div><div class="ctrl"><button type="button" data-dl="md">DRAWING_RULES.md をダウンロード</button><button type="button" data-dl="json">drawing_rules.json をダウンロード</button><button type="button" data-dl="copy">英語版をまとめてコピー</button></div><div class="readout" aria-live="polite"></div></div>
+</div></section>
+<section id="sum"><div class="wrap"><h2>9部まとめ</h2>
+<div class="tbl"><table><thead><tr><th>チャプター</th><th>ひと言</th><th>作業のコツ</th></tr></thead><tbody><tr><td>ランウェイ</td><td>原理をモデルごとのカード3行に</td><td>ハルの形・シアの表現・モアの仕上げ</td></tr><tr><td>1セット目</td><td>カードそのままでリクエスト</td><td>曖昧な行はAIの癖どおりに出る</td></tr><tr><td>審査</td><td>5行 ○2 △1 ×0</td><td>X1 似ている・X2 原理・X3 自然さ・作画先生が見落としたルール</td></tr><tr><td>2セット目</td><td>数字・結果・仕上げ前の点検</td><td>人物・服・姿勢・参考画はそのまま</td></tr><tr><td>最終選定</td><td>モデルごとに点数の高いセット</td><td>同じなら2セット、改善しなければそのまま書く</td></tr><tr><td>クロージング</td><td>最終プロンプトを読者に</td><td>ルールブックと試験台で自分のリクエスト文を点検</td></tr></tbody></table></div></div></section>
+<section id="outro"><div class="wrap"><h2>次へ</h2><div class="talk"><div class="line"><img src="assets/chars/doctor_e08.webp" alt="博士" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-doc)">박사</b>열두 번째 편을 여기서 마칩니다. 규칙은 출발점이에요. 여러분의 캐릭터에 맞게 고쳐 쓰세요.</div></div><div class="line"><img src="assets/chars/fruitfly_e09.webp" alt="ショウジョウバエ研究員" width="96" height="96" loading="lazy"><div class="bub"><b style="color:var(--c-fly)">ショウジョウバエ研究員</b>そして結果は必ず診断順で確認すること!</div></div></div>
+<div class="next"><a href="practice/index.html">← 8部 実践練習場</a><a href="index.html">目次へ →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知識索引 — このページの言葉探し</h2>
+<p class="muted">このページに出てきた概念・方法・たとえ・使い道をまとめました。検索して、「解説を見る」で本文に戻れます。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>オントロジー・書誌パッケージをダウンロード</h2>
+<p class="muted">知識索引を出典つきでファイルにダウンロードします。書誌管理は BibTeX・RIS、オントロジー編集は Turtle、グラフツールは CSV、複数ページの統合は kg.json です。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "09_rules", "series": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실", "nodes": [{"id": "lab:method/runway", "type": "Method", "label": {"ko": "런웨이 — 규칙 카드를 AI에게 건네기", "en": "Runway: rule cards for AI", "ja": "ランウェイ — ルールカードをAIに渡す"}, "page": "09_rules.html", "anchor": "#runway", "definition": {"ko": "모델 세 명이 원리를 세 줄씩 카드로 정리해 요청문에 붙인다", "ja": "モデル3人が原理を3行ずつカードにまとめ、リクエスト文に添える"}, "source": "lab:work/structure_first_drawing_12"}, {"id": "lab:application/set1", "type": "Application", "label": {"ko": "1세트 — 카드 그대로", "en": "Set 1: cards as written", "ja": "1セット — カードのまま"}, "page": "09_rules.html", "anchor": "#set1", "definition": {"ko": "규칙 카드를 고치지 않고 요청한 결과", "ja": "ルールカードを変えずに依頼した結果"}, "source": "lab:work/structure_first_drawing_12"}, {"id": "lab:method/judging", "type": "Method", "label": {"ko": "심사 — 다섯 줄 ○△×", "en": "Judging: five checks", "ja": "審査 — 5行 ○△×"}, "page": "09_rules.html", "anchor": "#judging", "definition": {"ko": "규칙 세 줄·고정값·기준선을 ○2 △1 ×0으로, 10점 만점", "ja": "ルール3行・固定値・基準線を ○2 △1 ×0 で、10点満点"}, "source": "lab:work/structure_first_drawing_12"}, {"id": "lab:application/set2", "type": "Application", "label": {"ko": "2세트 — 숫자·결과로 고친 보강판", "en": "Set 2: strengthened rules", "ja": "2セット — 数字・結果で直した補強版"}, "page": "09_rules.html", "anchor": "#set2", "definition": {"ko": "흐릿한 줄을 숫자와 결과로 고치고 끝내기 전 점검 줄을 붙인다", "ja": "曖昧な行を数字と結果で直し、仕上げ前の点検行を添える"}, "source": "lab:work/structure_first_drawing_12"}, {"id": "lab:application/final", "type": "Application", "label": {"ko": "최종 선정과 클로징", "en": "Final prompts", "ja": "最終選定とクロージング"}, "page": "09_rules.html", "anchor": "#final", "definition": {"ko": "모델마다 점수가 높은 세트의 프롬프트를 독자에게 건넨다", "ja": "モデルごとに点数の高いセットのプロンプトを読者に渡す"}, "source": "lab:work/structure_first_drawing_12"}], "edges": [{"s": "lab:method/runway", "p": "motivates", "o": "lab:application/set1"}, {"s": "lab:application/set1", "p": "motivates", "o": "lab:method/judging"}, {"s": "lab:method/judging", "p": "motivates", "o": "lab:application/set2"}, {"s": "lab:application/set2", "p": "motivates", "o": "lab:application/final"}]}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:method/runway", "@type": "Method", "skos:prefLabel": [{"@value": "런웨이 — 규칙 카드를 AI에게 건네기", "@language": "ko"}, {"@value": "Runway: rule cards for AI", "@language": "en"}], "skos:definition": "모델 세 명이 원리를 세 줄씩 카드로 정리해 요청문에 붙인다", "schema:url": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#runway"}, {"@id": "urn:lab:application/set1", "@type": "Application", "skos:prefLabel": [{"@value": "1세트 — 카드 그대로", "@language": "ko"}, {"@value": "Set 1: cards as written", "@language": "en"}], "skos:definition": "규칙 카드를 고치지 않고 요청한 결과", "schema:url": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#set1"}, {"@id": "urn:lab:method/judging", "@type": "Method", "skos:prefLabel": [{"@value": "심사 — 다섯 줄 ○△×", "@language": "ko"}, {"@value": "Judging: five checks", "@language": "en"}], "skos:definition": "규칙 세 줄·고정값·기준선을 ○2 △1 ×0으로, 10점 만점", "schema:url": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#judging"}, {"@id": "urn:lab:application/set2", "@type": "Application", "skos:prefLabel": [{"@value": "2세트 — 숫자·결과로 고친 보강판", "@language": "ko"}, {"@value": "Set 2: strengthened rules", "@language": "en"}], "skos:definition": "흐릿한 줄을 숫자와 결과로 고치고 끝내기 전 점검 줄을 붙인다", "schema:url": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#set2"}, {"@id": "urn:lab:application/final", "@type": "Application", "skos:prefLabel": [{"@value": "최종 선정과 클로징", "@language": "ko"}, {"@value": "Final prompts", "@language": "en"}], "skos:definition": "모델마다 점수가 높은 세트의 프롬프트를 독자에게 건넨다", "schema:url": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#final"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "nemurinemu_2021", "title": "プロ絵師の描き方がわかる 美少女キャラデッサンの流儀 — LESSON 3 (p.120~159)", "author": "ねむりねむ (宝島社 編)", "year": 2021, "note": "宝島社. 얼굴 아타리·눈·윤곽·표정·볼과 귀, 머리카락, 몸 비율, 손, 옷, 몸짓의 원리만 참고. 그림·문장·도식·구성 순서는 옮기지 않음."}, {"id": "yatomi_2021", "title": "制服女子キャラ描き込みドリル — Lesson 1~5, Column 1~5 (p.13~150)", "author": "やとみ", "year": 2021, "note": "ソーテック社. 얼굴·머리·몸·손·옷의 구조와 몸짓의 원리만 참고. 교복은 연구실 의상으로 바꾸고, 노출·속옷·몸매 강조 내용은 쓰지 않음."}, {"id": "loomis_1943", "title": "Figure Drawing for All It's Worth", "author": "Andrew Loomis", "year": 1943, "note": "Viking Press — 두신으로 재는 인체 비율의 고전적 설명"}, {"id": "winter_2009", "title": "Biomechanics and Motor Control of Human Movement (4th ed.)", "author": "David A. Winter", "year": 2009, "note": "Wiley — 몸 마디의 무게 비율과 무게 중심(이 편의 무게 비율은 이를 단순화한 예시값)"}, {"id": "napier_1956", "title": "The prehensile movements of the human hand", "author": "John R. Napier", "year": 1956, "note": "Journal of Bone and Joint Surgery 38-B(4), 902-913 — 힘 잡기와 정밀 잡기"}, {"id": "ekman_1971", "title": "Constants across cultures in the face and emotion", "author": "Paul Ekman, Wallace V. Friesen", "year": 1971, "note": "JPSP 17(2), 124-129 — 기본 감정"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "prev_10", "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "author": "안상선", "year": 2026, "note": "작화선생이 처음 나온 편. https://adminmrobo.github.io/drawing_lab_10/"}, {"id": "prev_09", "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "author": "안상선", "year": 2026, "note": "머리 모양. https://adminmrobo.github.io/drawing_lab_09/"}, {"id": "prev_01", "title": "구조 먼저 그리기 연구실 01 · 옷장 편", "author": "안상선", "year": 2026, "note": "옷 주름. https://adminmrobo.github.io/structure_first_drawing_lab_01/"}]</script>
+<script type="application/json" id="page-meta">{"title": "09_rules", "series": "構造から描く 研究室12・作画先生の人体教室", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-05", "version": "v1.0", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실", "language": ["ja"], "translationOf": "09_rules.html"}</script>
+<footer><div class="wrap">
+<h3>出典・参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>資料</th><th>どこに使ったか</th></tr></thead><tbody><tr><td>[1]</td><td>ねむりねむ (宝島社 編) (2021). プロ絵師の描き方がわかる 美少女キャラデッサンの流儀 — LESSON 3 (p.120~159)</td><td>宝島社. 顔のアタリ・目・輪郭・表情・頬と耳、髪の毛、体の比率、手、服、身振りの原理だけを参考。絵・文章・図・構成の順番は写していない。</td></tr><tr><td>[2]</td><td>やとみ (2021). 制服女子キャラ描き込みドリル — Lesson 1~5, Column 1~5 (p.13~150)</td><td>ソーテック社. 顔・頭・体・手・服の構造と身振りの原理だけを参考。制服は研究室の衣装に変え、露出・下着・体型を強調する内容は使わない。</td></tr><tr><td>[3]</td><td>Andrew Loomis (1943). Figure Drawing for All It&#x27;s Worth</td><td>Viking Press — 頭の数で測る人体の比率の古典的な説明</td></tr><tr><td>[4]</td><td>David A. Winter (2009). Biomechanics and Motor Control of Human Movement (4th ed.)</td><td>Wiley — 体の節の重さの比率と重心（この編の重さの比率はこれを単純化した例示値）</td></tr><tr><td>[5]</td><td>John R. Napier (1956). The prehensile movements of the human hand</td><td>Journal of Bone and Joint Surgery 38-B(4), 902-913 — 力をつかむ握りと精密なつかみ</td></tr><tr><td>[6]</td><td>Paul Ekman, Wallace V. Friesen (1971). Constants across cultures in the face and emotion</td><td>JPSP 17(2), 124-129 — 基本的な感情</td></tr><tr><td>[7]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022 — 文の指示で絵を作る拡散モデル（部分修正を含む）</td></tr><tr><td>[8]</td><td>アン・サンソン (2026). 構造から描く 研究室10・顔の基本編</td><td>作画先生が初めて登場した回。https://adminmrobo.github.io/drawing_lab_10/</td></tr><tr><td>[9]</td><td>アン・サンソン (2026). 構造から描く 研究室09・ヘアキャスティング編</td><td>髪型。https://adminmrobo.github.io/drawing_lab_09/</td></tr><tr><td>[10]</td><td>アン・サンソン (2026). 構造から描く 研究室01・衣装棚編</td><td>服のしわ。https://adminmrobo.github.io/structure_first_drawing_lab_01/</td></tr></tbody></table></div>
+<h3>例示値・説明用の数字</h3>
+<p>頭7つ分の基準線の高さ、肩・腰・骨盤の幅、手足の節の長さ、体の節の重さの比率、指の節の比率、表情の数字4つと見本、口の形の値、年齢印象の式（38 − 16 × 顔の見た目 + 4 × (頭の数 − 7)）、前髪の印象の値、硬さ、余裕率としわの数の式、服の厚さ、コートの大きさの段階、首・胴体が回る限界、歩く角度、練習帳の基準値、評価団の点数は、すべて原理を示すための例示値です。実際の人・作品・道具ごとに異なります。実験の人物はページ内で数字で直接描いた単純な図式です。</p>
+<p><b>教室のルール</b> — 登場人物はすべて大人です（ハル・シア・モア20代、作画先生30代後半、博士は大人の男性）。体の構造はクロッキーの着装と比率線だけで示し、露出・下着・特定部位の大きさの比較は扱いません。比率は頭の数と関節の位置で書きます。学校の制服は研究室の衣装に変えました。</p>
+<p>キャラクターの名前・設定・絵は、著作権者アン・サンソンの許可なく使用できません。キャラクターの絵: <a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>.</p>
+<p>文 · Ahn Sangsun（株式会社M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-05 · v1.0</p>
+<p><a href="index.html">目次</a> · <a href="01_face.html">1部</a> · <a href="02_hair.html">2部</a> · <a href="03_body.html">3部</a> · <a href="04_hand.html">4部</a> · <a href="05_clothes.html">5部</a> · <a href="06_gesture.html">6部</a> · <a href="07_failure_lab.html">7部</a> · <a href="practice/index.html">8部 練習帳</a> · <a href="09_rules.html">9部 ルール</a> · <a href="https://github.com/adminmrobo/drawing_lab_12">リポジトリ</a></p>
+</div></footer>
+<script src="assets/panels.js"></script>
+</body></html>
