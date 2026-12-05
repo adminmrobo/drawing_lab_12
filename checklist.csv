@@ -179,7 +179,13 @@ c6_10_haru.webp,06_gesture.html,6-10 웅크려 앉으면 고관절이 1.5머리�
 c6_10_sia.webp,06_gesture.html,6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다,anime,"시아 — 바닥의 물건을 줍기 위해 웅크려 앉은 전신 — 무릎이 발끝 앞, 발뒤꿈치를 든 모습"
 c6_10_moa.webp,06_gesture.html,6-10 웅크려 앉으면 고관절이 1.5머리까지 내려오고 발뒤꿈치가 든다,anime,"모아 — 바닥의 물건을 줍기 위해 웅크려 앉은 전신 — 무릎이 발끝 앞, 발뒤꿈치를 든 모습"
 cover_07.webp,07_failure_lab.html,7부 표지,pixel,연구실 화실 · 칠판의 실패 그림 여덟 장 앞에서 돋보기를 든 초파리와 빨간 펜을 든 작화선생
-cover_09.webp,09_rules.html,9부 표지,pixel,"연구실 화실 · 두루마리 규칙서를 펼치는 주판봇과 작화선생, 모니터 속 AI에게 규칙서를 건네는 장면"
+cover_09.webp,09_rules.html,9부 표지,pixel,"연구실 런웨이 · 규칙 카드를 든 하루·시아·모아, 심사석의 X1·X2·X3와 작화선생, 지켜보는 박사·주판봇·초파리"
+rw_s1_haru.webp,09_rules.html,9부 런웨이 1세트(카드 그대로),anime,"하루 — 런웨이 1세트, 규칙 카드를 건네고 AI가 그린 전신"
+rw_s1_sia.webp,09_rules.html,9부 런웨이 1세트(카드 그대로),anime,"시아 — 런웨이 1세트, 규칙 카드를 건네고 AI가 그린 전신"
+rw_s1_moa.webp,09_rules.html,9부 런웨이 1세트(카드 그대로),anime,"모아 — 런웨이 1세트, 규칙 카드를 건네고 AI가 그린 전신"
+rw_s2_haru.webp,09_rules.html,9부 런웨이 2세트(보강판),anime,"하루 — 런웨이 2세트, 규칙 카드를 건네고 AI가 그린 전신"
+rw_s2_sia.webp,09_rules.html,9부 런웨이 2세트(보강판),anime,"시아 — 런웨이 2세트, 규칙 카드를 건네고 AI가 그린 전신"
+rw_s2_moa.webp,09_rules.html,9부 런웨이 2세트(보강판),anime,"모아 — 런웨이 2세트, 규칙 카드를 건네고 AI가 그린 전신"
 cover_index.webp,index.html,목차 표지,pixel,"연구실 화실 · 크로키북을 든 작화선생 앞에 선 하루·시아·모아, 이젤 앞에 앉은 박사·주판봇·초파리"
 cover_08.webp,practice/index.html,8부 표지,pixel,"연구실 연습장 · 조작판 앞의 하루·시아·모아와 지켜보는 작화선생, 응원하는 초파리"
 fail_1.webp,07_failure_lab.html,7부 실패 1 · 무릎까지 내려오는 팔,anime,팔이 지나치게 길어 손목이 무릎 근처까지 내려온 전신
@@ -202,5 +208,3 @@ m5_1b.webp,05_clothes.html,5부 직접 만들기 B,anime,B — 겹침 순서 틀
 m5_2b.webp,05_clothes.html,5부 직접 만들기 B,anime,B — 몸을 키우기 (모아 — 넉넉한 롱코트를 입은 전신 — 내려온 어깨선과 손등을 덮는 소매)
 m6_1b.webp,06_gesture.html,6부 직접 만들기 B,anime,B — 목만 150° (시아 — 어깨 너머로 뒤돌아보는 전신 — 머리·어깨·골반이 다른 각도로 돌아간 모습)
 m6_2b.webp,06_gesture.html,6부 직접 만들기 B,anime,B — 코트만 반대로 (작화선생 — 바람 속에 선 전신 — 머리카락과 코트 자락이 같은 쪽으로 날린다)
-m9_1a.webp,09_rules.html,9부 직접 만들기 A,anime,규칙서를 붙여 만든 하루 — 카페에서 쉬는 모습
-m9_1b.webp,09_rules.html,9부 직접 만들기 B,anime,규칙서 없이 장면 한 줄로 만든 하루 — 카페에서 쉬는 모습

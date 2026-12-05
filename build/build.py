@@ -12,9 +12,10 @@ from content_tail import P7, P9, FLOW, CAST_NOTE
 import model
 from content_make import MAKE
 from make_requests import PROMPTS, CONV_OF, ATTACH_OF, MODELS, NAME_KO, chap_keys, REGEN
-from rules import RULES_MD
+from rules import as_md as _as_md
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RULES_MD = _as_md()
 VER = "v1.0"
 DATE = "2026-12-05"
 SITE = "https://adminmrobo.github.io/drawing_lab_12/"
@@ -270,6 +271,9 @@ def kg_collect():
                 aid = f"analogy/c{P['no']}-{i}"
                 KG.append((aid, "Analogy", c["analogy"][0], c["analogy"][1], P["file"], "#" + c["id"], c["daily"]))
                 KG_EDGES.append((aid, "explains", nid))
+    for nid, t, ko, en, a, d in P9.get("kgnodes", []):
+        KG.append((nid, t, ko, en, P9["file"], a, d))
+    KG_EDGES.extend([("method/runway", "motivates", "application/set1"), ("application/set1", "motivates", "method/judging"), ("method/judging", "motivates", "application/set2"), ("application/set2", "motivates", "application/final")])
     KG.append(("application/fails", "Application", "인체 그림 실패 8종", "Eight figure-drawing failures", P7["file"], "#fails", "비율·아타리·시선·머리카락·손가락·겹침·균형·바람"))
     KG.append(("open/age-word", "OpenQuestion", "옷 이름 하나로 어려 보이는 현상", "Apparent age drift from clothing words", P7["file"], "#drift", "옷 이름 대신 소재·핏·성인 나이·두신을 적는다"))
     KG.append(("application/practice", "Application", "실전 연습장", "Practice set", "practice/index.html", "#ruler", "비율 자·표정 조율대·겹쳐 입기 공방·균형 저울"))
@@ -338,20 +342,88 @@ def flow_strip(cur=None, pre=""):
         cells.append(f'<a href="{pre}{f}"{mark}><b>{n}부</b>{E(t)}</a>')
     return '<div class="flowgrid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr));margin-top:16px">' + "".join(cells) + "</div>"
 
+def runway_html():
+    import runway12 as RW
+    from ui import S as SEL
+    def ppr(m, st):
+        return (f'<div class="promptbox"><b>{NAME_KO[m]} · {"1세트 — 카드 그대로" if st == "s1" else "2세트 — 보강판"}</b><p class="hint">첨부: {E(ATTACH_OF[m])}</p>'
+                f'<pre>{E(RW.prompt(m, st))}</pre><button type="button" class="btn copy">복사하기</button></div>')
+    def setrow(st):
+        return '<div class="quad" style="grid-template-columns:repeat(3,1fr)">' + "".join(
+            art(f"rw_{st}_{m}", RW.ACTUAL.get(f"rw_{st}_{m}", PROMPTS[f"rw_{st}_{m}"][3]), "2/3", NAME_KO[m]) for m in RW.MODELS) + "</div>"
+    cards = ""
+    for m in RW.MODELS:
+        r = RW.ROLE[m]
+        li = "".join(f'<li><b>{E(k)}</b> <a href="{l}">배운 곳</a><br><span class="muted" style="font-size:13px">{E(e1)}</span></li>' for k, e1, e2, l in RW.RULES[m])
+        cards += f'<div class="box"><h4>{face(m, "e14" if m != "sia" else "e10")} {NAME_KO[m]} — {E(r[0])} <small class="muted">({E(r[1])})</small></h4><ol style="padding-left:20px;margin:6px 0">{li}</ol></div>'
+    out = f"""<section class="room" id="runway"><div class="wrap"><div class="roomno">9부 · 런웨이</div><h2>모델 세 명이 규칙 카드를 건넨다</h2>
+<p class="muted">하루·시아·모아가 1~7부의 원리를 세 줄씩 카드로 들고 나갑니다. 카드 아래에는 모든 그림에 똑같이 붙는 캐릭터 고정값과 기준선이 함께 갑니다.</p>
+{talk([("teacher", "e01", "규칙은 짧고, 하나에 하나만 말하게 쓰세요. 그리고 어디서 배웠는지 늘 연결해 두세요."), ("haru", "e19", "제 카드 첫 줄은 1부의 십자선이에요. 얼굴을 30° 돌려 걸을게요.")])}
+<div class="pair" style="grid-template-columns:repeat(3,1fr)">{cards}</div>
+<div class="rulebox"><h3>모든 카드에 함께 붙는 기준선</h3><ul style="margin:0;padding-left:20px">{"".join(f"<li>{E(k)}</li>" for _, k, _ in __import__("rules").BASELINE)}</ul></div>
+</div></section>
+<section class="room" id="set1"><div class="wrap"><div class="roomno">9부 · 1세트</div><h2>1세트 — 카드를 고치지 않고 그대로 건넨다</h2>
+<p class="muted">카드의 영어 문장을 손대지 않고 요청문에 붙였습니다. 인물·옷·자세·참고 그림은 2세트와 같습니다.</p>
+{setrow("s1")}
+<details class="code"><summary>1세트 프롬프트 세 개 보기</summary>{"".join(ppr(m, "s1") for m in RW.MODELS)}</details>
+</div></section>
+"""
+    J = RW.JUDGING
+    rows = ""
+    lines = ["규칙 1", "규칙 2", "규칙 3", "캐릭터 고정값", "기준선"]
+    for m in RW.MODELS:
+        for st in ("s1", "s2"):
+            j = J.get(st, {}).get(m)
+            cells = ([RW.MARK[x][0] for x in j["rules"]] + [RW.MARK[j["fixed"]][0], RW.MARK[j["base"]][0]] + [str(RW.score(j))]) if j else ["—"] * 6
+            rows += f"<tr><td>{NAME_KO[m]}</td><td>{'1세트' if st == 's1' else '2세트'}</td>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+    pend = "" if J else '<p class="hint">채점 전 — 그림을 받으면 심사단이 실제 그림을 보고 채웁니다.</p>'
+    cm = RW.COMMENTS
+    com = talk([(k, "e16" if k != "teacher" else "e01", cm[k]) for k in ("x1", "x2", "x3", "teacher") if k in cm]) if cm else ""
+    out += f"""<section class="room" id="judging"><div class="wrap"><div class="roomno">9부 · 심사</div><h2>심사 — 다섯 줄을 ○2 △1 ×0으로, 10점 만점</h2>
+<p class="muted">그림마다 규칙 세 줄, 캐릭터 고정값, 기준선을 봅니다. X1은 닮음(고정값), X2는 원리(규칙 세 줄), X3는 자연스러움, 작화선생은 놓친 규칙을 짚습니다.</p>
+{talk([("x1", "e16", "닮음은 고정값으로 봅니다. 하루의 번 두 개와 남색 줄, 모아의 왼쪽 리본."), ("x2", "e16", "원리는 카드 세 줄이 그림에 보이는지."), ("x3", "e16", "자연스러움은 따로 한 줄 평으로 남길게요."), ("teacher", "e01", "저는 AI가 놓친 줄만 짚겠습니다. 흐릿하게 쓴 줄일수록 잘 놓치거든요.")])}
+<div class="tbl"><table><thead><tr><th>모델</th><th>세트</th>{"".join(f"<th>{x}</th>" for x in lines)}<th>합계</th></tr></thead><tbody>{rows}</tbody></table></div>{pend}{com}
+<p class="hint">○ 따름 2 · △ 일부 1 · × 무시 0. 점수는 이 편 심사단의 판정이며 도구·시점에 따라 결과는 매번 다릅니다.</p>
+</div></section>
+<section class="room" id="set2"><div class="wrap"><div class="roomno">9부 · 2세트</div><h2>2세트 — 흐릿한 줄을 숫자와 결과로 고쳐 다시 건넨다</h2>
+<div class="box"><ul style="margin:0;padding-left:20px">{"".join(f"<li><b>{NAME_KO[m]}</b> — {E(RW.WEAK[m])}</li>" for m in RW.MODELS)}<li>규칙에 번호를 붙이고, 끝에 '끝내기 전 1~3번과 고정값을 하나씩 확인' 줄을 더했습니다. 인물·옷·자세·참고 그림은 1세트와 같습니다.</li></ul></div>
+<div class="panel"><div class="ph"><b>카드 비교</b><small>1세트와 2세트 프롬프트에서 바뀐 줄을 봅니다</small></div><div data-panel="p9_runway"></div><div class="ctrl">{SEL("m", "모델", [(m, NAME_KO[m]) for m in RW.MODELS], "haru")}</div><div class="readout" aria-live="polite"></div></div>
+{setrow("s2")}
+<details class="code"><summary>2세트 프롬프트 세 개 보기</summary>{"".join(ppr(m, "s2") for m in RW.MODELS)}</details>
+</div></section>
+"""
+    givers = {"haru": ("doctor", "e08"), "sia": ("jupanbot", "e16"), "moa": ("fruitfly", "e09")}
+    fin = ""
+    for m in RW.MODELS:
+        st = RW.final_set(m)
+        g = givers[m]
+        lead = (f"{NAME_KO[m]}의 최종 프롬프트는 <b>{'1세트' if st == 's1' else '2세트'}</b>입니다." if st else f"{NAME_KO[m]}의 최종 프롬프트는 심사 뒤에 정합니다. 지금은 2세트(보강판)를 먼저 건넵니다.")
+        fin += f'<div class="failcard"><h3>{face(g[0], g[1])} {E(CH[g[0]][0])}가 건네는 {NAME_KO[m]}의 프롬프트</h3><p>{lead}</p>{ppr(m, st or "s2")}</div>'
+    out += f"""<section class="room" id="final"><div class="wrap"><div class="roomno">9부 · 최종 선정과 클로징</div><h2>최종 프롬프트 — 이제 여러분 차례</h2>
+<p class="muted">모델마다 합계가 높은 세트를 고릅니다(같으면 2세트). 2세트가 나아지지 않았으면 그대로 적습니다.</p>
+{fin}
+{talk([("doctor", "e08", "제가 하루의 프롬프트를, 주판봇이 시아를, 초파리가 모아를 건넵니다. 복사해서 여러분의 도구에 넣어 보세요."), ("jupanbot", "e16", "숫자로 고쳐 쓴 줄이 얼마나 지켜지는지, 직접 세어 보세요!"), ("fruitfly", "e09", "결과는 7부 진단 순서로 보고, 처음 걸린 줄 하나만 고쳐서 다시 해 보세요.")])}
+<div class="panel"><div class="ph"><b>규칙 시험대</b><small>내 요청문이 규칙을 몇 개 담았는지 낱말로 점검합니다</small></div><div data-panel="p9_test"></div><div class="ctrl"><textarea class="rt" name="txt" aria-label="요청문">Upper-body three-quarter view of Moa, cute smile, a cardigan over a white blouse, holding a teacup, white frilled headband and a white ribbon over her LEFT ear, adult woman in her twenties, modest outfit, no text.</textarea><button type="button" data-v="rules">규칙서 영어 묶음 붙이기</button></div><div class="readout" aria-live="polite"></div></div>
+<div class="panel"><div class="ph"><b>규칙서 내려받기</b><small>런웨이 카드 · 기준선 · 고정값 · 비율 · 원리 · 점검 질문</small></div><div data-panel="p9_full"></div><div class="ctrl"><button type="button" data-dl="md">DRAWING_RULES.md 내려받기</button><button type="button" data-dl="json">drawing_rules.json 내려받기</button><button type="button" data-dl="copy">영어 묶음 복사</button></div><div class="readout" aria-live="polite"></div></div>
+</div></section>
+"""
+    return out
+
 def build_part(P):
     t = f"{SERIES} {P['no']}부 — {P['title']}"
     s = head(t, P["desc"], P["og"], P["file"])
     navl = [(f"#{c['id']}", f"{P['no']}-{k+1}") for k, c in enumerate(P["chapters"])]
+    if P["no"] == 9: navl = [("#runway", "런웨이"), ("#set1", "1세트"), ("#judging", "심사"), ("#set2", "2세트"), ("#final", "최종 선정")]
     if P.get("fails"): navl += [("#fails", "실패 8종")]
     if MAKE.get(P["no"]): navl += [("#make", "직접 만들기")]
-    navl += [("#judge", "평가"), ("#sum", "정리"), (P["next"][0], "다음 →")]
+    navl += ([("#judge", "평가")] if P.get("judge") else []) + [("#sum", "정리"), (P["next"][0], "다음 →")]
     s += nav(navl)
     s += cover(P["cover_key"], P["cover_cap"], P["cover_cast"])
-    chn = "".join(f'<a href="#{c["id"]}">{P["no"]}-{k+1} {E(c["title"].split(" — ")[0])}</a>' for k, c in enumerate(P["chapters"]))
+    chn = "".join(f'<a href="#{c["id"]}">{P["no"]}-{k+1} {E(c["title"].split(" — ")[0])}</a>' for k, c in enumerate(P["chapters"])) or "".join(f'<a href="{h}">{E(t)}</a>' for h, t in [("#runway", "런웨이"), ("#set1", "1세트"), ("#judging", "심사"), ("#set2", "2세트"), ("#final", "최종 선정과 클로징")])
     s += f"""<header class="hero"><div class="wrap"><span class="kicker">{E(P['kicker'])}</span><h1>{E(P['title'])}</h1><p class="lead">{E(P['lead'])}</p>
 <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p></div></header>
 <section><div class="wrap">{three(*P['three'], ABBR)}<p class="hint" style="margin-top:10px">{E(RULE_SHORT)}</p></div></section>
-<section><div class="wrap"><h2>오늘의 과제</h2>{talk(P['intro'])}<h3>이 부의 챕터</h3><div class="chapnav">{chn}</div>{flow_strip(P['no'])}</div></section>
+<section><div class="wrap"><h2>오늘의 과제</h2>{talk(P['intro'])}<h3>{"이 부의 순서" if P["no"] == 9 else "이 부의 챕터"}</h3><div class="chapnav">{chn}</div>{flow_strip(P['no'])}</div></section>
 """
     for k, c in enumerate(P["chapters"]):
         s += chapter(P, k + 1, c)
@@ -362,8 +434,10 @@ def build_part(P):
         s += f'<div class="failcard" id="drift"><h3>{E(d["title"])}</h3>' + "".join(f"<p>{E(x)}</p>" for x in d["body"]) + '<p><span class="chip">연결된 원리</span><a href="03_body.html#c1">3-1 7두신 기준선</a> · <a href="01_face.html#c8">1-8 볼·귀·홍조와 나이</a> · <a href="03_body.html#c6">3-6 나이 저울</a></p></div></div></section>'
     if P.get("extra_html"):
         s += P["extra_html"]
+    if P["no"] == 9:
+        s += runway_html()
     s += make_section(P)
-    s += judge(P["judge"]) + summary(P) + outro(P)
+    s += (judge(P["judge"]) if P.get("judge") else "") + summary(P) + outro(P)
     s += kg_block(P["file"].replace(".html", ""), [P["file"]])
     s += footer()
     open(os.path.join(ROOT, P["file"]), "w").write(s)
@@ -376,7 +450,7 @@ def build_index():
     s += cover("cover_index", "연구실 화실 · 크로키북을 든 작화선생 앞에 선 하루·시아·모아, 이젤 앞에 앉은 박사·주판봇·초파리·X1~X3", [("teacher", "e01"), ("haru", "e19"), ("sia", "e10"), ("moa", "e14"), ("jupanbot", "e16"), ("fruitfly", "e09")])
     cards = [(P["rep"], P["rep_e"], f"{P['no']}부 · {P['kicker'].split(' · ')[-1]}", P["title"].split(" — ")[0], P["card"], P["file"]) for P in PARTS[:7]]
     cards.insert(7, ("x1", "e16", "8부 · 전원", "실전 연습장", "비율 자 · 표정 조율대 · 겹쳐 입기 공방 · 균형 저울.", "practice/index.html"))
-    cards.append((P9["rep"], P9["rep_e"], "9부 · 작화선생·주판봇", P9["title"].split(" — ")[0], P9["card"], P9["file"]))
+    cards.append((P9["rep"], P9["rep_e"], "9부 · 하루·시아·모아", P9["title"].split(" — ")[0], P9["card"], P9["file"]))
     cardh = "".join(f'<a class="card" href="{f}">{face(k, e)}<span class="n">{E(n)}</span><h3>{E(h)}</h3><p>{E(p)}</p></a>' for k, e, n, h, p, f in cards)
     from ui import R, S
     s += f"""<header class="hero"><div class="wrap"><span class="kicker">연구실 특별편 · 그리기와 렌더링 · 열두 번째 편</span>
@@ -473,7 +547,7 @@ if __name__ == "__main__":
             from content_tail import FAILS as _F, DIAG as _D
             faild = [[f["title"], _D.index(f["opts"][f["ans"]]), f["fix"], f["link"][0], f["link"][1]] for f in _F]
             J = lambda o: json.dumps(o, ensure_ascii=False)
-            parts.append("var M=" + J(model.export()) + ";\nvar RULES_MD=" + J(RULES_MD) + ";\nvar RULES_JSON=" + J(_r.as_json()) + ";\nvar RULES_EN=" + J(_r.prompt_block()) + ";\nvar FAILD=" + J(faild) + ";\nvar DIAGN=" + J(_D) + ";\n")
+            parts.append("var M=" + J(model.export()) + ";\nvar RULES_MD=" + J(RULES_MD) + ";\nvar RULES_JSON=" + J(_r.as_json()) + ";\nvar RULES_EN=" + J(_r.prompt_block()) + ";\nvar FAILD=" + J(faild) + ";\nvar DIAGN=" + J(_D) + ";\nvar RWP=" + J({m: {st: __import__("runway12").prompt(m, st) for st in ("s1", "s2")} for m in __import__("runway12").MODELS}) + ";\n")
         else:
             parts.append(open(os.path.join(ROOT, "build", f)).read())
     open(os.path.join(ROOT, "assets", "panels.js"), "w").write("".join(parts))

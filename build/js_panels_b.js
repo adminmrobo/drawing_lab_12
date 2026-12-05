@@ -244,3 +244,10 @@ P.p9_test=function(h){var ta=pick(h,'textarea');function up(){var R_=rtest(ta.va
 
 /* 복사 버튼 (프롬프트 상자) */
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.btn.copy');if(!b)return;var p=b.parentNode.querySelector('pre');if(p)copyText(p.textContent,b);});
+
+/* 9부 런웨이: 1세트와 2세트 프롬프트 비교 */
+P.p9_runway=function(h){function up(){var m=rv(h,'m');var a=RWP[m].s1.split('\n'),b=RWP[m].s2.split('\n');
+  var row=function(L,o,cls){return L.map(function(x){var same=o.indexOf(x)>=0;return '<div style="padding:2px 8px;border-radius:4px;'+(same?'color:#7a8794':'background:'+cls+';font-weight:500')+'">'+x.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div>';}).join('');};
+  h.innerHTML='<div class="pair"><div><h4>1세트 — 카드 그대로</h4><div style="font:12.5px/1.55 ui-monospace,monospace">'+row(a,b,'#fdeceb')+'</div></div><div><h4>2세트 — 보강판</h4><div style="font:12.5px/1.55 ui-monospace,monospace">'+row(b,a,'#e8f6ec')+'</div></div></div>';
+  var ch=b.filter(function(x){return a.indexOf(x)<0;}).length;out(h).innerHTML='바뀐 줄 <b>'+ch+'</b>개(색칠). 인물·옷·자세·기준선 줄은 두 세트가 같습니다(회색).';}
+  allIn(h,up);up();};

@@ -1,6 +1,44 @@
 # AI에게 건네는 드로잉 규칙서 v1.0
 
-> 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 9부. 그림 생성 AI에게 요청문과 함께 붙여 넣는 규칙 묶음입니다.
+> 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 9부(연구실 런웨이). 하루·시아·모아가 AI에게 건넨 규칙 카드와, 요청문과 함께 붙여 넣는 규칙 묶음입니다.
+
+## 0. 런웨이 카드 — 하루·시아·모아가 건네는 규칙
+
+### 하루 — 형태 (얼굴·몸·손 — 1·3·4부)
+
+1. **얼굴은 구 위의 십자선에 얹는다**  
+   1세트: `Construct the face on a sphere with a center line and an eye line.`  
+   2세트: `Head turned 30 degrees to her left: the center line sits half a radius from the middle of the face; both eyes sit on the same curved eye line, the far eye slightly narrower.`
+2. **성인 7두신, 관절은 정해진 높이에**  
+   1세트: `Adult proportions, about 7 heads tall.`  
+   2세트: `About 7 head-lengths tall: elbows at waist level, wrists at crotch level, knees 5.25 head-lengths below the top of the head; full adult leg length.`
+3. **손은 손바닥 상자와 세 마디 손가락**  
+   1세트: `Draw her hands carefully with five fingers.`  
+   2세트: `Each visible hand: palm built as a box, exactly five fingers, three segments per finger and two for the thumb; the open hand shows all five fingers clearly separated.`
+
+### 시아 — 표현 (표정·몸짓 — 1·6부)
+
+1. **표정은 세기로 정한다**  
+   1세트: `A gentle smile.`  
+   2세트: `Joy at half strength (a subtle smile): mouth closed, corners slightly raised, eyes relaxed and half-smiling, brows neutral — not laughing.`
+2. **걸을 때 팔다리는 반대로**  
+   1세트: `She is walking naturally.`  
+   2세트: `Mid-stride: LEFT leg forward with the RIGHT arm forward (opposite arm and leg); stride about 40 percent of her height; shoulders and hips turn slightly in opposite directions.`
+3. **바람은 한 방향, 끝일수록 많이**  
+   1세트: `Her hair and dress move in the breeze.`  
+   2세트: `One breeze from the viewer's left: hair tips and the dress hem both move to the right; hair roots stay on the scalp; the long hair moves more than the dress.`
+
+### 모아 — 마감 (머리카락·옷·점검 — 2·5·7부)
+
+1. **머리카락은 가마에서 흐르는 다발**  
+   1세트: `Long wavy hair.`  
+   2세트: `Hair grouped into 6 to 8 large bundles that flow from one whorl at the back of the crown and fall to mid-back; same length on both sides.`
+2. **옷은 안에서 밖으로 겹친다**  
+   1세트: `She wears a blouse, a cardigan and a long coat.`  
+   2세트: `Layers from inside out: blouse, then cardigan, then the open long coat; the blouse collar and cuffs peek out about one finger width; the coat sits visibly outside the cardigan.`
+3. **소품은 좌우까지 고정한다**  
+   1세트: `She wears her white ribbon and headband.`  
+   2세트: `Exactly ONE white ribbon over her LEFT ear (the viewer's right side) and the white frilled headband; check left and right before finishing.`
 
 ## 1. 기준선 (가장 먼저 지킨다)
 

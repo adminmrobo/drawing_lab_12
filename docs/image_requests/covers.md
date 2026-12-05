@@ -149,24 +149,14 @@ No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no 
 
 ## cover_09.webp
 - 페이지: 09_rules.html · 9부 표지
-- 설명: 연구실 화실 · 두루마리 규칙서를 펼치는 주판봇과 작화선생, 모니터 속 AI에게 규칙서를 건네는 장면
-- 첨부: jupanbot_ref_genspark_v0.png
+- 설명: 연구실 런웨이 · 규칙 카드를 든 하루·시아·모아, 심사석의 X1·X2·X3와 작화선생, 지켜보는 박사·주판봇·초파리
+- 첨부: haru_anime_base.png, haru_sheet.png
 
 ```
 Website top cover illustration, wide 16:9.
-Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2-3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
-Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
-Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
-Scene: A bright lab classroom. AbaBot unrolls a long paper scroll of rules (blank lines, no readable text) together with the Drawing Teacher; the scroll leads into a computer monitor; Haru, Sia and Moa stand as reference models; the Fruit Fly checks items with a pencil.
-Characters:
-  AbaBot (AbaBot, boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
-  the Drawing Teacher (woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook);
-  Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes);
-  Sia (woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings);
-  Moa (woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes);
-  the Fruit Fly (tiny cartoon fruit fly researcher, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
-Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
-No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands. All characters are adults with adult proportions; modest clothing.
+16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline; bright daytime research lab.
+Layout: a white fashion runway runs from the back to the front of the room, with a tall measuring stick marked in seven head-length blocks beside it. Three adult women models walk on it holding small blank cards: Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes), Sia (woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), Moa (woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes). Right side: a judges' table with three small judges seen from behind and the Drawing Teacher (woman in her late thirties, dark navy bob, yellow pencil behind her right ear, gray work shirt). Left side: the Professor (adult man, dark hair with a white streak, thick eyebrows, round glasses), a boxy CRT-monitor robot and a small fruit-fly researcher watching.
+Faces and hands in the central safe area. No text, letters, numbers or logos. All people are adults; modest clothing; not resembling any famous character.
 ```
 
 ## cover_index.webp

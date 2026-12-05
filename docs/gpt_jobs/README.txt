@@ -1,4 +1,4 @@
-구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — GPT 이미지 API 작업 꾸러미 (205장)
+구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 — GPT 이미지 API 작업 꾸러미 (209장)
 
 1) 이 폴더에서:  pip install openai pillow
 2) API 키는 환경 변수로만:  export OPENAI_API_KEY=...   (PowerShell: $env:OPENAI_API_KEY="...")

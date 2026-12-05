@@ -1,4 +1,4 @@
-# 그림 요청문 — make_b (14장)
+# 그림 요청문 — make_b (12장)
 
 ## m1_1b.webp
 - 페이지: 01_face.html · 1부 직접 만들기 B
@@ -204,54 +204,5 @@ Scene: Full-body view standing outdoors on a bright breezy day wearing a long co
 Background: plain white studio background, soft even light, small contact shadow under the feet if feet are visible.
 Rules: All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man. Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger. No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts. When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings). No school uniforms and no school clothing words; describe lab outfits instead. Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length. Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions. Not resembling any real person or famous character; no text, numbers or logos in the image.
 Same image. Change only: make only the coat hem blow to the left while the hair still blows to the right; keep the same framing.
-```
-
-## m9_1a.webp
-- 페이지: 09_rules.html · 9부 직접 만들기 A
-- 설명: 규칙서를 붙여 만든 하루 — 카페에서 쉬는 모습
-- 첨부: haru_anime_base.png, haru_sheet.png
-
-```
-Illustration, tall 2:3 portrait.
-Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions (about 7 heads tall).
-Match the attached reference images exactly (face, hair color, accessories, outfit colors).
-Character: Haru (woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes).
-Outfit: lavender hoodie under an open white lab coat, dark straight trousers.
-Scene: Haru relaxing at a bright lab cafe table with a cup of tea, three-quarter view, upper body, gentle smile.
-Background: plain white studio background, soft even light, small contact shadow under the feet if feet are visible.
-Rules: All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man. Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger. No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts. When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings). No school uniforms and no school clothing words; describe lab outfits instead. Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length. Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions. Not resembling any real person or famous character; no text, numbers or logos in the image.
-
-DRAWING RULES (attach to every request):
-- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
-- Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
-- No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
-- When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
-- No school uniforms and no school clothing words; describe lab outfits instead.
-- Skirts at knee length or longer; maid outfits only classic, long-sleeved and calf-length.
-- Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
-- Not resembling any real person or famous character; no text, numbers or logos in the image.
-Characters:
-- Drawing Teacher: woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook.
-- Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.
-- Sia: woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings.
-- Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.
-- Professor (guest): adult man, dark hair with a white streak, very thick eyebrows; round glasses normally, teal square glasses only when in a good mood.
-Proportions: about 7 head-lengths tall; chin 1, shoulders 1.35, elbows 2.75, waist 2.9, crotch level 3.6, wrists 3.75, knees 5.25, soles 7; hand length about 0.75 of the head length; foot length about one head-length; seated height 5.2 heads on a chair; the torso keeps its standing length.
-Principles:
-- Construct the head with a circle and cross guideline; state head angles in degrees; both eyes look the same way; looking down raises the ears.
-- Hair flows in bundles from the whorl; same length from every view; roots stay on the scalp, tips move; keep accessories on the correct side.
-- Place joints on the 7-head guide; a raised arm stretches the side of the torso; sitting never shortens the torso.
-- Palm box plus three segments per finger (two for the thumb); exactly five fingers.
-- Clothes hang from shoulders and waist; extra fabric becomes folds; layer from inside to outside; folds follow the forces.
-- Center of gravity above the supporting foot; opposite arm and leg when walking; head, shoulders and hips share a turn; one wind direction for everything.
-```
-
-## m9_1b.webp
-- 페이지: 09_rules.html · 9부 직접 만들기 B
-- 설명: 규칙서 없이 장면 한 줄로 만든 하루 — 카페에서 쉬는 모습
-- 첨부: haru_anime_base.png, haru_sheet.png
-
-```
-Haru from the attached reference relaxing at a cafe table with a cup of tea, anime style.
 ```
 

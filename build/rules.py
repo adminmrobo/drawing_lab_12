@@ -56,8 +56,13 @@ CHECK = [
     "결과를 7부 진단 순서(비율 → 아타리 → 얼굴 → 머리카락 → 손 → 옷 → 균형)로 점검했는가?",
 ]
 
+def runway():
+    import runway12 as RW
+    return [dict(model=m, name=RW.NAME[m], role=RW.ROLE[m][0], scope=RW.ROLE[m][1],
+                 cards=[dict(ko=k, set1=a, set2=b, learn=l) for k, a, b, l in RW.RULES[m]]) for m in RW.MODELS]
+
 def as_json():
-    return dict(title="AI에게 건네는 드로잉 규칙서 — 구조 먼저 그리기 연구실 12", version=VERSION,
+    return dict(runway=runway(), title="AI에게 건네는 드로잉 규칙서 — 구조 먼저 그리기 연구실 12", version=VERSION,
                 baseline=[dict(id=i, ko=k, en=e) for i, k, e in BASELINE],
                 characters=[dict(id=i, name=n, ko=k, en=e) for i, n, k, e in CHARS],
                 ratios=[dict(name=n, ko=k, en=e) for n, k, e in RATIO],
@@ -70,8 +75,11 @@ def prompt_block():
             + "\nProportions: " + "; ".join(f"{e}" for _, _, e in RATIO) + ".\nPrinciples:\n" + "\n".join("- " + e for _, _, e in PRINCIPLE))
 
 def as_md():
-    L = [f"# AI에게 건네는 드로잉 규칙서 v{VERSION}", "", "> 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 9부. 그림 생성 AI에게 요청문과 함께 붙여 넣는 규칙 묶음입니다.", "",
-         "## 1. 기준선 (가장 먼저 지킨다)", ""] + [f"- **{k}**  \n  `{e}`" for _, k, e in BASELINE]
+    L = [f"# AI에게 건네는 드로잉 규칙서 v{VERSION}", "", "> 구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실 9부(연구실 런웨이). 하루·시아·모아가 AI에게 건넨 규칙 카드와, 요청문과 함께 붙여 넣는 규칙 묶음입니다.", "",
+         "## 0. 런웨이 카드 — 하루·시아·모아가 건네는 규칙", ""]
+    for c in runway():
+        L += [f"### {c['name']} — {c['role']} ({c['scope']})", ""] + [f"{i + 1}. **{x['ko']}**  \n   1세트: `{x['set1']}`  \n   2세트: `{x['set2']}`" for i, x in enumerate(c["cards"])] + [""]
+    L += ["## 1. 기준선 (가장 먼저 지킨다)", ""] + [f"- **{k}**  \n  `{e}`" for _, k, e in BASELINE]
     L += ["", "## 2. 캐릭터 고정값", ""] + [f"- **{n}** — {k}  \n  `{e}`" for _, n, k, e in CHARS]
     L += ["", "## 3. 비율 상수 (머리 단위)", "", "| 항목 | 값 |", "|---|---|"] + [f"| {n} | {k} |" for n, k, _ in RATIO]
     L += ["", "## 4. 부별 원리 한 줄", ""] + [f"- **{n}**: {k}" for n, k, _ in PRINCIPLE]
@@ -80,12 +88,11 @@ def as_md():
     L += ["", "## 7. 붙여 넣는 영어 묶음", "", "```", prompt_block(), "```", "", "모든 숫자는 원리를 보이기 위한 예시값입니다. 출처: https://adminmrobo.github.io/drawing_lab_12/09_rules.html"]
     return "\n".join(L) + "\n"
 
-RULES_MD = as_md()
 GUARD_EN = " ".join(e for _, _, e in BASELINE)
 
 if __name__ == "__main__":
     ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
-    open(os.path.join(ROOT, "docs", "DRAWING_RULES.md"), "w", encoding="utf-8").write(RULES_MD)
+    open(os.path.join(ROOT, "docs", "DRAWING_RULES.md"), "w", encoding="utf-8").write(as_md())
     json.dump(as_json(), open(os.path.join(ROOT, "docs", "drawing_rules.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print("rules", len(RULES_MD))
+    print("rules ok")

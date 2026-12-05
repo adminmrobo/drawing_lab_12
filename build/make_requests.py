@@ -69,6 +69,13 @@ def build_all():
         chars = [k for k, _ in P["cover_cast"]]
         m = {"jupanbot": "bot", "fruitfly": "fly"}
         cc = [m.get(k, k) for k in chars if k not in ("x1", "x2", "x3")]
+        if no == 9:
+            import runway12 as RW
+            add(P["cover_key"], no, "9부 표지", P["cover_cap"], RW.COVER, "pixel", cc, conv="cover")
+            for st in ("s1", "s2"):
+                for m in RW.MODELS:
+                    add(f"rw_{st}_{m}", 9, f"9부 런웨이 {'1세트(카드 그대로)' if st == 's1' else '2세트(보강판)'}", f"{NAME_KO[m]} — 런웨이 {'1세트' if st == 's1' else '2세트'}, 규칙 카드를 건네고 AI가 그린 전신", RW.prompt(m, st), "anime", [m], conv="runway")
+            continue
         add(P["cover_key"], no, f"{no}부 표지", P["cover_cap"], f"Website top cover illustration, wide 16:9.\n{PIX}\nScene: {P['cover_en']}\nCharacters:\n  " + ";\n  ".join(who(c) for c in cc) + f".\n{SAFE}\n{ENDC}", "pixel", cc, conv="cover")
         for i, c in enumerate(P["chapters"], 1):
             if not c.get("img"):

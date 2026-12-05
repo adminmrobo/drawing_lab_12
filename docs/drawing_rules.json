@@ -1,4 +1,84 @@
 {
+  "runway": [
+    {
+      "model": "haru",
+      "name": "하루",
+      "role": "형태",
+      "scope": "얼굴·몸·손 — 1·3·4부",
+      "cards": [
+        {
+          "ko": "얼굴은 구 위의 십자선에 얹는다",
+          "set1": "Construct the face on a sphere with a center line and an eye line.",
+          "set2": "Head turned 30 degrees to her left: the center line sits half a radius from the middle of the face; both eyes sit on the same curved eye line, the far eye slightly narrower.",
+          "learn": "01_face.html#c1"
+        },
+        {
+          "ko": "성인 7두신, 관절은 정해진 높이에",
+          "set1": "Adult proportions, about 7 heads tall.",
+          "set2": "About 7 head-lengths tall: elbows at waist level, wrists at crotch level, knees 5.25 head-lengths below the top of the head; full adult leg length.",
+          "learn": "03_body.html#c1"
+        },
+        {
+          "ko": "손은 손바닥 상자와 세 마디 손가락",
+          "set1": "Draw her hands carefully with five fingers.",
+          "set2": "Each visible hand: palm built as a box, exactly five fingers, three segments per finger and two for the thumb; the open hand shows all five fingers clearly separated.",
+          "learn": "04_hand.html#c1"
+        }
+      ]
+    },
+    {
+      "model": "sia",
+      "name": "시아",
+      "role": "표현",
+      "scope": "표정·몸짓 — 1·6부",
+      "cards": [
+        {
+          "ko": "표정은 세기로 정한다",
+          "set1": "A gentle smile.",
+          "set2": "Joy at half strength (a subtle smile): mouth closed, corners slightly raised, eyes relaxed and half-smiling, brows neutral — not laughing.",
+          "learn": "01_face.html#c7"
+        },
+        {
+          "ko": "걸을 때 팔다리는 반대로",
+          "set1": "She is walking naturally.",
+          "set2": "Mid-stride: LEFT leg forward with the RIGHT arm forward (opposite arm and leg); stride about 40 percent of her height; shoulders and hips turn slightly in opposite directions.",
+          "learn": "06_gesture.html#c5"
+        },
+        {
+          "ko": "바람은 한 방향, 끝일수록 많이",
+          "set1": "Her hair and dress move in the breeze.",
+          "set2": "One breeze from the viewer's left: hair tips and the dress hem both move to the right; hair roots stay on the scalp; the long hair moves more than the dress.",
+          "learn": "06_gesture.html#c9"
+        }
+      ]
+    },
+    {
+      "model": "moa",
+      "name": "모아",
+      "role": "마감",
+      "scope": "머리카락·옷·점검 — 2·5·7부",
+      "cards": [
+        {
+          "ko": "머리카락은 가마에서 흐르는 다발",
+          "set1": "Long wavy hair.",
+          "set2": "Hair grouped into 6 to 8 large bundles that flow from one whorl at the back of the crown and fall to mid-back; same length on both sides.",
+          "learn": "02_hair.html#c1"
+        },
+        {
+          "ko": "옷은 안에서 밖으로 겹친다",
+          "set1": "She wears a blouse, a cardigan and a long coat.",
+          "set2": "Layers from inside out: blouse, then cardigan, then the open long coat; the blouse collar and cuffs peek out about one finger width; the coat sits visibly outside the cardigan.",
+          "learn": "05_clothes.html#c5"
+        },
+        {
+          "ko": "소품은 좌우까지 고정한다",
+          "set1": "She wears her white ribbon and headband.",
+          "set2": "Exactly ONE white ribbon over her LEFT ear (the viewer's right side) and the white frilled headband; check left and right before finishing.",
+          "learn": "02_hair.html#c4"
+        }
+      ]
+    }
+  ],
   "title": "AI에게 건네는 드로잉 규칙서 — 구조 먼저 그리기 연구실 12",
   "version": "1.0",
   "baseline": [

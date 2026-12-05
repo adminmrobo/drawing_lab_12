@@ -1,9 +1,10 @@
 {
  "series": "구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실",
  "date": "2026-12-05",
- "total": 205,
+ "total": 209,
  "status": {
-  "ready": 205
+  "ready": 203,
+  "pending": 6
  },
  "images": {
   "ref_croquis_teacher": {
@@ -1273,6 +1274,48 @@
    "style": "pixel",
    "status": "ready"
   },
+  "rw_s1_haru": {
+   "file": "rw_s1_haru.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 1세트(카드 그대로)",
+   "style": "anime",
+   "status": "pending"
+  },
+  "rw_s1_sia": {
+   "file": "rw_s1_sia.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 1세트(카드 그대로)",
+   "style": "anime",
+   "status": "pending"
+  },
+  "rw_s1_moa": {
+   "file": "rw_s1_moa.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 1세트(카드 그대로)",
+   "style": "anime",
+   "status": "pending"
+  },
+  "rw_s2_haru": {
+   "file": "rw_s2_haru.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 2세트(보강판)",
+   "style": "anime",
+   "status": "pending"
+  },
+  "rw_s2_sia": {
+   "file": "rw_s2_sia.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 2세트(보강판)",
+   "style": "anime",
+   "status": "pending"
+  },
+  "rw_s2_moa": {
+   "file": "rw_s2_moa.webp",
+   "page": "09_rules.html",
+   "part": "9부 런웨이 2세트(보강판)",
+   "style": "anime",
+   "status": "pending"
+  },
   "cover_index": {
    "file": "cover_index.webp",
    "page": "index.html",
@@ -1424,20 +1467,6 @@
    "file": "m6_2b.webp",
    "page": "06_gesture.html",
    "part": "6부 직접 만들기 B",
-   "style": "anime",
-   "status": "ready"
-  },
-  "m9_1a": {
-   "file": "m9_1a.webp",
-   "page": "09_rules.html",
-   "part": "9부 직접 만들기 A",
-   "style": "anime",
-   "status": "ready"
-  },
-  "m9_1b": {
-   "file": "m9_1b.webp",
-   "page": "09_rules.html",
-   "part": "9부 직접 만들기 B",
    "style": "anime",
    "status": "ready"
   }
