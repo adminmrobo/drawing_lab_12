@@ -68,3 +68,5 @@ dict(id="watch",key="st12_watch",img="c4_3_teacher",name="시계를 보는 작�
  fix=("고개는 숙였지만 눈동자가 시계보다 조금 앞을 봅니다.","The irises sit at the bottom of the eyes, clearly aimed at the watch."),
  to="박사로 옮기기",who=DOC+", wearing a white lab coat over a black vest, white shirt and black tie",ref="doctor_sheet.png",why="안경을 쓴 인물에서도 시선이 시계에 닿는지 봅니다."),
 ]
+FR = {"watch":None,"step":None,"stand":None,"climb":None}
+for _i in ITEMS: _i["fr"] = FR.get(_i["id"], "Framing: full body, head to toe inside the frame.")
