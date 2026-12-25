@@ -404,7 +404,7 @@ python3 build/make_og.py         # 공유 미리보기
 python3 build/check_pages.py     # 390px·1280px, 콘솔 오류, 깨진 실험 (로컬 서버 8765)
 python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 ```
-그림을 받으면 `python3 build/import_images.py <out 폴더>` 로 WebP로 바꾼 뒤 다시 빌드합니다.
+Когда картинки получены, запустите `python3 build/import_images.py <out 폴더>` — он переведёт их в WebP, после чего сборка выполняется заново.
 
 Текст · Ан Сансун (генеральный директор M-Robo) · [об авторе](https://adminmrobo.github.io/who_am_i/who_am_i.html). Имена, настройки и изображения персонажей нельзя использовать без разрешения правообладателя.
 
