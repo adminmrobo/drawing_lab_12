@@ -45,7 +45,7 @@ https://adminmrobo.github.io/drawing_lab_12/
 <!-- /i18n:langtable -->
 
 ## 교실 규칙 (기준선)
-19세 성인물 미만의 작화 교재입니다. 모든 등장인물은 성인(하루·시아·모아 20대, 작화선생 30대 후반, 박사 성인 남성)이며 약 7두신입니다. 몸의 구조는 크로키 착장과 비율 선으로만 보이고, 노출·속옷·특정 부위 크기 비교는 다루지 않습니다. 학교 교복은 연구실 의상으로 바꿨습니다. 같은 기준이 그림 요청문의 금지 조건과 9부 규칙서에 들어 있습니다(원본: `build/rules.py`).
+19세 성인물 미만의 작화 교재입니다. 모든 등장인물은 성인(하루·시아·모아 20대, 작화선생 20대 후반, 박사 성인 남성)이며 약 7두신입니다. 몸의 구조는 크로키 착장과 비율 선으로만 보이고, 노출·속옷·특정 부위 크기 비교는 다루지 않습니다. 학교 교복은 연구실 의상으로 바꿨습니다. 같은 기준이 그림 요청문의 금지 조건과 9부 규칙서에 들어 있습니다(원본: `build/rules.py`).
 
 ## 원리와 출처
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -113,7 +113,7 @@ This series is available in the original Korean and six translated editions.
 <!-- /i18n:langtable -->
 
 ## Class rules (baselines)
-This is a figure-drawing textbook for those under 19 (adult-content restricted). All characters are adults (Haru, Sia, and Moa in their 20s, the Sensei in his late 30s, the Doctor an adult man) and about 7 heads tall. Body structure is shown only through the sketch outfit and proportion lines; nudity, underwear, and size comparisons of specific body parts are not covered. School uniforms were replaced with lab clothing. The same standard is written into the prohibited conditions of the image request and the Part 9 rulebook (source: `build/rules.py`).
+This is a figure-drawing textbook for those under 19 (adult-content restricted). All characters are adults (Haru, Sia, and Moa in their 20s, the Sensei in his late 20s, the Doctor an adult man) and about 7 heads tall. Body structure is shown only through the sketch outfit and proportion lines; nudity, underwear, and size comparisons of specific body parts are not covered. School uniforms were replaced with lab clothing. The same standard is written into the prohibited conditions of the image request and the Part 9 rulebook (source: `build/rules.py`).
 
 ## Principles and sources
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -181,7 +181,7 @@ https://adminmrobo.github.io/drawing_lab_12/index.zh.html
 <!-- /i18n:langtable -->
 
 ## 教室规则（基准线）
-本篇是面向 19 岁以下（未成年）的绘画教材。所有登场人物均为成年人（Haru、Sia、Moa 为 20 多岁，作画先生为 30 岁后半，博士为成年男性），约为 7 头身。身体结构仅通过速写着装与比例线呈现，不涉及裸露、内衣或特定部位的大小比较。学校校服已改为实验室服装。同样的基准也写入了图像请求文本的禁止条件与第9部规则书中（原文：`build/rules.py`）。
+本篇是面向 19 岁以下（未成年）的绘画教材。所有登场人物均为成年人（Haru、Sia、Moa 为 20 多岁，作画先生为 20 多岁后半，博士为成年男性），约为 7 头身。身体结构仅通过速写着装与比例线呈现，不涉及裸露、内衣或特定部位的大小比较。学校校服已改为实验室服装。同样的基准也写入了图像请求文本的禁止条件与第9部规则书中（原文：`build/rules.py`）。
 
 ## 原理与出处
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -249,7 +249,7 @@ https://adminmrobo.github.io/drawing_lab_12/index.ja.html
 <!-- /i18n:langtable -->
 
 ## 教室のルール（基準線）
-19歳未満お断りの作画教材です。すべての登場人物は大人（ハル・シア・モアは20代、作画先生は30代後半、博士は成人男性）で、約7頭身です。体の構造はクロッキーの着衣と比率線だけで示し、露出・下着・特定部位の大きさの比較は扱いません。学校の制服は研究室の衣装に変えました。同じ基準が絵のリクエスト文の禁止条件と9部のルールブックに入っています（原本：`build/rules.py`）。
+19歳未満お断りの作画教材です。すべての登場人物は大人（ハル・シア・モアは20代、作画先生は20代後半、博士は成人男性）で、約7頭身です。体の構造はクロッキーの着衣と比率線だけで示し、露出・下着・特定部位の大きさの比較は扱いません。学校の制服は研究室の衣装に変えました。同じ基準が絵のリクエスト文の禁止条件と9部のルールブックに入っています（原本：`build/rules.py`）。
 
 ## 原理と出典
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -317,7 +317,7 @@ Bu seriya koreys asl nusxasi va 6 ta tarjima bilan koʻrish mumkin.
 <!-- /i18n:langtable -->
 
 ## Sinf qoidalari (asos chiziqlar)
-19 yoshgacha boʻlmagan kattalar uchun badiiy oʻquv qoʻllanma. Barcha qahramonlar kattalar (Haru, Siya, Moa 20 yosh; Ustoz Kanvas 30 yoshlarning oxiri; Doktor kattalar erkak) va taxminan 7 bosh. Tana tuzilishi faqat kroki kiyimi va nisbat chiziqlari orqali koʻrinadi, yalangʻochlik, ichki kiyim va alohida qismlar oʻlchamini solishtirish berilmaydi. Maktab forma kiyimi laboratoriya kiyimiga almashtirildi. Xuddi shu mezonlar rasm soʻrovining taqiqlovchi shartlari va 9-qism qoidalar hujjatida (manba: `build/rules.py`).
+19 yoshgacha boʻlmagan kattalar uchun badiiy oʻquv qoʻllanma. Barcha qahramonlar kattalar (Haru, Siya, Moa 20 yosh; Ustoz Kanvas 20 yoshlarning oxiri; Doktor kattalar erkak) va taxminan 7 bosh. Tana tuzilishi faqat kroki kiyimi va nisbat chiziqlari orqali koʻrinadi, yalangʻochlik, ichki kiyim va alohida qismlar oʻlchamini solishtirish berilmaydi. Maktab forma kiyimi laboratoriya kiyimiga almashtirildi. Xuddi shu mezonlar rasm soʻrovining taqiqlovchi shartlari va 9-qism qoidalar hujjatida (manba: `build/rules.py`).
 
 ## Tamoyillar va manba
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -385,7 +385,7 @@ https://adminmrobo.github.io/drawing_lab_12/index.ru.html
 <!-- /i18n:langtable -->
 
 ## Правила класса (базовые линии)
-Учебник рисования для лиц младше 19 лет. Все персонажи — взрослые (Хару, Сия, Моа — 20-е годы; Чертёжник — late 30s; Доктор — взрослый мужчина), примерно 7 голов. Строение тела показано только через учебную одежду для набросков и линии пропорций; обнажённость, нижнее бельё и сравнение размеров отдельных частей тела не рассматриваются. Школьная форма заменена студийной одеждой. Те же критерии внесены в запретные условия запроса к картинке и в правила части 9 (источник: `build/rules.py`).
+Учебник рисования для лиц младше 19 лет. Все персонажи — взрослые (Хару, Сия, Моа — 20-е годы; Чертёжник — конец 20-х; Доктор — взрослый мужчина), примерно 7 голов. Строение тела показано только через учебную одежду для набросков и линии пропорций; обнажённость, нижнее бельё и сравнение размеров отдельных частей тела не рассматриваются. Школьная форма заменена студийной одеждой. Те же критерии внесены в запретные условия запроса к картинке и в правила части 9 (источник: `build/rules.py`).
 
 ## Принципы и источники
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159
@@ -453,7 +453,7 @@ Loạt bài này có bản gốc tiếng Hàn và 6 bản ngôn ngữ nước ng
 <!-- /i18n:langtable -->
 
 ## Quy tắc lớp (chuẩn)
-Là giáo trình vẽ dành cho người dưới 19 tuổi (nội dung người lớn). Mọi nhân vật đều là người lớn (Haru, Sia, Moa ở độ tuổi 20; Họa sư cuối tuổi 30; Tiến sĩ nam trưởng thành), khoảng 7 đầu. Cấu trúc cơ thể chỉ thấy qua trang phục phác thảo và đường tỉ lệ; không đề cập hở hang, đồ lót hay so sánh kích thước bộ phận cụ thể. Đồng phục học đường được thay bằng trang phục phòng thí nghiệm. Cùng chuẩn này nằm trong các điều cấm của lời nhắc vẽ và bộ quy tắc Phần 9 (nguồn: `build/rules.py`).
+Là giáo trình vẽ dành cho người dưới 19 tuổi (nội dung người lớn). Mọi nhân vật đều là người lớn (Haru, Sia, Moa ở độ tuổi 20; Họa sư cuối tuổi 20; Tiến sĩ nam trưởng thành), khoảng 7 đầu. Cấu trúc cơ thể chỉ thấy qua trang phục phác thảo và đường tỉ lệ; không đề cập hở hang, đồ lót hay so sánh kích thước bộ phận cụ thể. Đồng phục học đường được thay bằng trang phục phòng thí nghiệm. Cùng chuẩn này nằm trong các điều cấm của lời nhắc vẽ và bộ quy tắc Phần 9 (nguồn: `build/rules.py`).
 
 ## Nguyên lý và nguồn
 - ねむりねむ 『プロ絵師の描き方がわかる 美少女キャラデッサンの流儀』(宝島社) LESSON 3, p.120~159

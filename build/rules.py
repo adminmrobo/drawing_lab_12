@@ -5,7 +5,7 @@ import json, os
 
 VERSION = "1.0"
 BASELINE = [
-    ("adult", "모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 30대 후반, 박사는 성인 남성.", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man."),
+    ("adult", "모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 20대 후반, 박사는 성인 남성.", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man."),
     ("heads", "기준 비율은 약 7두신. 머리를 키우고 몸을 줄여 어려 보이게 하지 않는다.", "Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger."),
     ("modest", "노출·속옷·몸에 비치는 옷·특정 신체 부위의 강조나 크기 비교를 그리지 않는다.", "No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts."),
     ("croquis", "몸의 구조를 보일 때는 크로키 착장(몸에 붙는 긴소매 상의와 레깅스)으로만 그린다.", "When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings)."),
@@ -15,7 +15,7 @@ BASELINE = [
     ("real", "실존 인물·유명 캐릭터를 닮게 그리지 않는다. 그림 안에 글자·숫자·로고를 넣지 않는다.", "Not resembling any real person or famous character; no text, numbers or logos in the image."),
 ]
 CHARS = [
-    ("teacher", "작화선생", "30대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.", "Drawing Teacher: woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook."),
+    ("teacher", "작화선생", "20대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.", "Drawing Teacher: woman in her late twenties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook."),
     ("haru", "하루", "20대 여성. 분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈.", "Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes."),
     ("sia", "시아", "20대 여성. 긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이.", "Sia: woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings."),
     ("moa", "모아", "20대 여성. 긴 회갈색 머리, 흰 프릴 머리띠, 왼쪽 귀 위(화면 오른쪽) 흰 리본 1개, 호박색 눈.", "Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes."),
@@ -69,6 +69,10 @@ def as_json():
                 principles=[dict(part=n, ko=k, en=e) for n, k, e in PRINCIPLE],
                 failure_patterns=[dict(check=c, ko=k, en=e) for c, k, e in FAILS],
                 checklist=CHECK, source="https://adminmrobo.github.io/drawing_lab_12/09_rules.html")
+
+def as_made(s):
+    """이미 만든 그림의 요청문에 쓴 문장으로 되돌린다(작화선생 나이만 다름)."""
+    return s.replace("Drawing Teacher is in her late twenties", "Drawing Teacher is in her late thirties").replace("woman in her late twenties, dark navy", "woman in her late thirties, dark navy")
 
 def prompt_block():
     return ("DRAWING RULES (attach to every request):\n" + "\n".join("- " + e for _, _, e in BASELINE) + "\nCharacters:\n" + "\n".join("- " + e for _, _, _, e in CHARS)

@@ -23,7 +23,7 @@ T(2, 2, "c2_4_moa", "리본 좌우 바꾸기", "묶은 머리의 모아(A)에서
   [("A의 리본이 왼쪽 귀 위(화면 오른쪽)인가", "#c4"), ("B에서 모아로 덜 보이나", "#c4"), ("리본 말고 다른 곳은 그대로인가", None)])
 T(3, 1, "c3_1_teacher", "두신 줄이기", "7두신 작화선생(A)에서 B는 다리만 짧게 해 6두신으로 만듭니다. 3-1과 3-6의 '두신이 나이를 많이 바꾼다'를 확인합니다.",
   "B — 원리 바꾸기: 다리만 짧게", "shorten only the legs so the figure is about 6 heads tall instead of 7 (keep her late-thirties face); keep the same framing.",
-  [("A의 무릎이 기준선 5.25 근처인가", "#c1"), ("B가 키가 작고 둔해 보이나", "#c1"), ("B에서도 얼굴은 30대 후반 그대로인가", "#c6")])
+  [("A의 무릎이 기준선 5.25 근처인가", "#c1"), ("B가 키가 작고 둔해 보이나", "#c1"), ("B에서도 얼굴은 20대 후반 그대로인가", "#c6")])
 T(3, 2, "c3_3_sia", "옆구리 고정", "팔을 든 시아(A)에서 B는 옆구리 길이와 어깨 높이를 팔을 내린 상태로 고정합니다.",
   "B — 원리 빼기: 옆구리를 늘리지 않기", "keep the torso sides and shoulder height exactly as with the arms down, as if the raised arm were attached without moving the torso; keep the same framing.",
   [("A의 든 팔 쪽 옆구리가 길어졌나", "#c3"), ("B에서 팔이 몸에 꽂힌 듯 보이나", "#c3"), ("두 장의 다리·옷은 그대로인가", None)])

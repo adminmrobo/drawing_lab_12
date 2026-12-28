@@ -84,8 +84,8 @@
   "baseline": [
     {
       "id": "adult",
-      "ko": "모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 30대 후반, 박사는 성인 남성.",
-      "en": "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man."
+      "ko": "모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 20대 후반, 박사는 성인 남성.",
+      "en": "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man."
     },
     {
       "id": "heads",
@@ -127,8 +127,8 @@
     {
       "id": "teacher",
       "name": "작화선생",
-      "ko": "30대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.",
-      "en": "Drawing Teacher: woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook."
+      "ko": "20대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.",
+      "en": "Drawing Teacher: woman in her late twenties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook."
     },
     {
       "id": "haru",

@@ -4,7 +4,9 @@
 모든 요청문 끝에 9부 규칙서의 기준선(GUARD_EN)을 붙인다."""
 import os, sys, csv
 sys.path.insert(0, os.path.dirname(__file__))
-from rules import GUARD_EN, CHARS
+from rules import GUARD_EN as _G, CHARS as _C, as_made
+# 그림을 실제로 만든 문장(기록)이므로 작화선생 나이는 당시 값으로 둔다(2026-12-28에 설정만 20대 후반으로 바뀜)
+GUARD_EN = as_made(_G); CHARS = [(a, b, c, as_made(d)) for a, b, c, d in _C]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 MODELS = ["teacher", "haru", "sia", "moa"]
@@ -103,7 +105,7 @@ def build_all():
         w, sc, _ = FAILP[n]
         add(f["key"], 7, f"7부 {f['title']}", f["alt"], body_prompt(w, sc, OUT[w]), "anime", [w], conv="fail")
     # 직접 만들기 B (와 9부 A)
-    rules_block = __import__("rules").prompt_block()
+    rules_block = as_made(__import__("rules").prompt_block())
     for no, tasks in MAKE.items():
         for t in tasks:
             if no == 9:

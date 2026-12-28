@@ -42,8 +42,8 @@
 
 ## 1. 기준선 (가장 먼저 지킨다)
 
-- **모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 30대 후반, 박사는 성인 남성.**  
-  `All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.`
+- **모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 20대 후반, 박사는 성인 남성.**  
+  `All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man.`
 - **기준 비율은 약 7두신. 머리를 키우고 몸을 줄여 어려 보이게 하지 않는다.**  
   `Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.`
 - **노출·속옷·몸에 비치는 옷·특정 신체 부위의 강조나 크기 비교를 그리지 않는다.**  
@@ -61,8 +61,8 @@
 
 ## 2. 캐릭터 고정값
 
-- **작화선생** — 30대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.  
-  `Drawing Teacher: woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook.`
+- **작화선생** — 20대 후반 여성. 짙은 남색 곧은 단발, 오른쪽 귀에 꽂은 노란 연필, 안경 없음, 소매 걷은 회색 작업 셔츠, 크로키북.  
+  `Drawing Teacher: woman in her late twenties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook.`
 - **하루** — 20대 여성. 분홍 머리, 정수리 번 정확히 2개, 앞머리 가운데 남색 줄 1개, 큰 파란 눈.  
   `Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.`
 - **시아** — 20대 여성. 긴 흑발, 머리 장식 없음, 회색 눈, 작은 은 귀걸이.  
@@ -118,7 +118,7 @@
 
 ```
 DRAWING RULES (attach to every request):
-- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late thirties, the Professor is an adult man.
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man.
 - Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.
 - No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts.
 - When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings).
@@ -127,7 +127,7 @@ DRAWING RULES (attach to every request):
 - Do not use words such as cute, little, petite, chibi or childlike; when softening the face, also state adult proportions.
 - Not resembling any real person or famous character; no text, numbers or logos in the image.
 Characters:
-- Drawing Teacher: woman in her late thirties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook.
+- Drawing Teacher: woman in her late twenties, dark navy straight bob, a yellow pencil tucked behind her right ear, no glasses, gray work shirt with rolled-up sleeves, croquis sketchbook.
 - Haru: woman in her twenties, pink hair with EXACTLY TWO round buns on top and ONE navy streak in the center of the bangs, big blue eyes.
 - Sia: woman in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings.
 - Moa: woman in her twenties, long ash-beige hair, white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes.

@@ -4,7 +4,9 @@
 그림 요청문(make_requests.py)과 페이지의 프롬프트는 이 파일의 prompt()에서 함께 나온다.
 JUDGING·COMMENTS·ACTUAL은 그림을 받은 뒤 실제 그림을 보고 채운다(비어 있으면 '채점 전'으로 표시)."""
 import html
-from rules import CHARS, BASELINE
+from rules import CHARS as _C, BASELINE as _B, as_made
+# 이 파일의 프롬프트는 그림을 실제로 만든 문장(기록)이다. 작화선생 나이는 2026-12-28에 20대 후반으로 바뀌었지만 기록은 당시 값으로 둔다
+CHARS = [(a, b, c, as_made(d)) for a, b, c, d in _C]; BASELINE = [(a, b, as_made(c)) for a, b, c in _B]
 
 E = lambda t: html.escape(str(t), quote=True)
 MODELS = ["haru", "sia", "moa"]
