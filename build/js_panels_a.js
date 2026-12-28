@@ -1,7 +1,7 @@
 /* ===================== 실험 패널 A (목차 · 1부 얼굴 · 2부 머리카락 · 3부 몸) — M은 model.py에서 온 값 ===================== */
 function sc7(L,hd){return L<=1.2?L:1.2+(L-1.2)*(hd-1.2)/5.8;}
 function youthOf(k,c,b){return 0.4*(k-1)/0.6+0.3*c+0.3*b;}
-function lookAge(y,hd){return 29-7*y+4*(hd-7);}
+function lookAge(y,hd){return Math.round((29-9*y+4*(hd-7))*1e6)/1e6;}
 function NK(w){return {teacher:'작화선생',haru:'하루',sia:'시아',moa:'모아',doctor:'박사'}[w]||w;}
 function stage(h,W,H){var s=svgOf(h,W,H);bg(s,W,H);return s;}
 function setv(h,n,v){var e=pick(h,'[name='+n+']');if(e)e.value=v;}
@@ -90,7 +90,7 @@ P.p1_age=function(h){var wsel=pick(h,'[name=who]');wsel.addEventListener('change
     var U=300/Math.max(hd,6.5);headRuler(s,330,325,U,Math.ceil(hd),false);figure(s,400,325,U,{who:w,heads:hd,wear:w==='teacher'?'teacher':'croquis'});
     ktxt(s,470,60,'얼굴 어림 '+num(y,3),{size:14,fill:C.ink,weight:700});ktxt(s,470,88,'인상 나이 '+num(age,1)+'세',{size:16,fill:age<M.ADULT_MIN?C.red:C.green,weight:700});
     ktxt(s,470,116,'두신 '+num(hd,1),{size:13});
-    out(h).innerHTML='얼굴 어림 = 0.4 × '+num((k-1)/0.6,3)+' + 0.3 × '+num(c,2)+' + 0.3 × '+num(b,2)+' = '+num(y,3)+' → 인상 나이 = 29 − 7 × '+num(y,3)+' + 4 × ('+num(hd,1)+' − 7) = <b>'+num(age,1)+'세</b>(예시 식). '+(age<M.ADULT_MIN?verdict(false,'20세 아래로 읽힙니다. 이 편에서 쓰지 않는 조합입니다. 두신을 7로 되돌리세요.'):verdict(true,'성인으로 읽힙니다.'));}
+    out(h).innerHTML='얼굴 어림 = 0.4 × '+num((k-1)/0.6,3)+' + 0.3 × '+num(c,2)+' + 0.3 × '+num(b,2)+' = '+num(y,3)+' → 인상 나이 = 29 − 9 × '+num(y,3)+' + 4 × ('+num(hd,1)+' − 7) = <b>'+num(age,1)+'세</b>(예시 식). '+(age<M.ADULT_MIN?verdict(false,'20세 아래로 읽힙니다. 이 편에서 쓰지 않는 조합입니다. 두신을 7로 되돌리세요.'):verdict(true,'성인으로 읽힙니다.'));}
   allIn(h,up);up();};
 
 /* 2-1 가마와 다발 */

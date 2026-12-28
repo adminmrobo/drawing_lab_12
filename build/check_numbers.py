@@ -28,14 +28,14 @@ eq("이어 그리기 5", m.chain_err(5), 5); eq("기준선 2", m.ref_err(), 2)
 eq("대각선 시선", m.GAZE_K * math.cos(math.radians(45)), 0.269); chk("시선", 0.269, "0.269")
 eq("짜증 눈썹", m.variant("anger", 0.5)[1], -0.45); eq("짜증 입꼬리", m.variant("anger", 0.5)[2], -0.2); chk("짜증", 0, "눈썹 안쪽 −0.45, 입꼬리 −0.2")
 ages = {k: m.look_age(m.youth(*v[1:])) for k, v in m.FACE.items()}
-for k, t in [("teacher", "28.8"), ("haru", "24.2"), ("sia", "24.8"), ("moa", "23.7")]:
-    eq(k + " 인상 나이", round(ages[k], 1), float(t), 0.001); chk(k, ages[k], t + "세" if k != "teacher" else "28.8")
+for k, t in [("teacher", "28.7"), ("haru", "22.8"), ("sia", "23.6"), ("moa", "22.2")]:
+    eq(k + " 인상 나이", round(ages[k], 1), float(t), 0.001); chk(k, ages[k], t + "세" if k != "teacher" else "28.7")
 eq("하루 얼굴 어림", m.youth(*m.FACE["haru"][1:]), 0.69); chk("하루 어림", 0.69, "= 0.69")
-eq("두신 5 하루", m.look_age(m.youth(*m.FACE["haru"][1:]), 5), 16.17, 0.001); chk("16.17", 16.17, "16.17세")
-eq("얼굴 최대", m.look_age(1), 22); chk("22세", 22, "22세")
-eq("모아 홍조 1", round(m.look_age(m.youth(1.5, 0.7, 1.0)), 1), 23.1, 0.001); chk("23.1", 23.1, "23.1세")
-eq("나이 차", round(ages["teacher"] - ages["moa"], 1), 5.1, 0.001); chk("5.1", 5.1, "5.1세")
-eq("두신 6.5 얼굴 최대", m.look_age(1, 6.5), 20)
+eq("두신 5 하루", m.look_age(m.youth(*m.FACE["haru"][1:]), 5), 14.79, 0.001); chk("14.79", 14.79, "14.79세")
+eq("얼굴 최대", m.look_age(1), 20); chk("20세", 20, "20세")
+eq("모아 홍조 1", round(m.look_age(m.youth(1.5, 0.7, 1.0)), 1), 21.4, 0.001); chk("21.4", 21.4, "21.4세")
+eq("나이 차", round(ages["teacher"] - ages["moa"], 1), 6.5, 0.001); chk("6.5", 6.5, "6.5세")
+eq("두신 6.5 얼굴 최대", m.look_age(1, 6.5), 18)
 # 2부
 eq("긴 머리 흔들림", m.sway(2.6, 0.5, m.STIFF["hair"]), 1.04); eq("단발 흔들림", m.sway(0.95, 0.5, m.STIFF["hair"]), 0.38); chk("1.04", 1.04, "1.04")
 # 3부

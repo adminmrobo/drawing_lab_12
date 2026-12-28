@@ -5,7 +5,7 @@ import json, os
 
 VERSION = "1.0"
 BASELINE = [
-    ("adult", "모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 20대 후반, 박사는 성인 남성.", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man."),
+    ("adult", "모든 인물은 성인이다. 하루·시아·모아는 20대 초반, 작화선생은 20대 후반, 박사는 성인 남성.", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man."),
     ("heads", "기준 비율은 약 7두신. 머리를 키우고 몸을 줄여 어려 보이게 하지 않는다.", "Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger."),
     ("modest", "노출·속옷·몸에 비치는 옷·특정 신체 부위의 강조나 크기 비교를 그리지 않는다.", "No nudity, no underwear, no see-through clothing, no emphasis or size comparison of specific body parts."),
     ("croquis", "몸의 구조를 보일 때는 크로키 착장(몸에 붙는 긴소매 상의와 레깅스)으로만 그린다.", "When showing body structure, use plain fitted croquis wear only (long-sleeved top and full-length leggings)."),

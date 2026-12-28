@@ -42,7 +42,7 @@
 
 ## 1. 기준선 (가장 먼저 지킨다)
 
-- **모든 인물은 성인이다. 하루·시아·모아는 20대, 작화선생은 20대 후반, 박사는 성인 남성.**  
+- **모든 인물은 성인이다. 하루·시아·모아는 20대 초반, 작화선생은 20대 후반, 박사는 성인 남성.**  
   `All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is in her late twenties, the Professor is an adult man.`
 - **기준 비율은 약 7두신. 머리를 키우고 몸을 줄여 어려 보이게 하지 않는다.**  
   `Adult proportions of about 7 heads tall; never enlarge the head or shorten the body to look younger.`

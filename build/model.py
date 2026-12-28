@@ -46,9 +46,9 @@ def variant(base, k):
     return [min(1.0, max(-1.0 if i in (1, 2) else 0.0, x)) for i, x in enumerate(v)]
 
 # 1-8 · 3-6 인상 나이 (예시 식): 얼굴 어림 = 0.4 × 눈 크기 몫 + 0.3 × 볼 둥글기 + 0.3 × 홍조
-#   눈 크기 몫 = (눈 크기 배율 − 1) ÷ 0.6, 인상 나이 = 29 − 7 × 얼굴 어림 + 4 × (두신 − 7)
+#   눈 크기 몫 = (눈 크기 배율 − 1) ÷ 0.6, 인상 나이 = 29 − 9 × 얼굴 어림 + 4 × (두신 − 7)
 def youth(eyeK, cheek, blush): return 0.4 * (eyeK - 1) / 0.6 + 0.3 * cheek + 0.3 * blush
-def look_age(y, heads=7): return 29 - 7 * y + 4 * (heads - 7)
+def look_age(y, heads=7): return round(29 - 9 * y + 4 * (heads - 7), 6)
 ADULT_MIN = 20
 FACE = {"teacher": ("작화선생", 1.0, 0.1, 0.0), "haru": ("하루", 1.45, 0.7, 0.6), "sia": ("시아", 1.4, 0.6, 0.5), "moa": ("모아", 1.5, 0.7, 0.7)}
 
