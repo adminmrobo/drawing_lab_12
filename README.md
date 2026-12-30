@@ -53,6 +53,8 @@ https://adminmrobo.github.io/drawing_lab_12/
 
 책의 그림·문장·도식·구성 순서는 옮기지 않았습니다. 원리만 가져와 연구실 인물과 직접 움직이는 실험으로 새로 만들었습니다. 모든 숫자는 원리를 보이기 위한 예시값입니다.
 
+- 인형으로 직접 돌려 보기: 1·2·3·5·6부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+
 ## 빌드와 점검
 ```
 python3 build/rules.py           # 규칙서 MD·JSON
