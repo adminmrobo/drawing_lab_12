@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The face in Structure view. The lines on it show which way the face points.",
+    "Move \"Side turn\" and see how the center line bends."
+   ],
+   "zh": [
+    "结构视图中的脸。从脸上的线可以看出朝向。",
+    "移动“水平旋转”，看中线如何弯曲。"
+   ],
+   "ja": [
+    "構造表示の顔です。顔の上の線から、顔の向きが分かります。",
+    "「横回転」を動かし、真ん中の線がどう曲がるか見てください。"
+   ],
+   "uz": [
+    "Tuzilish koʻrinishidagi yuz. Undagi chiziqlardan yuz qayoqqa qaragani bilinadi.",
+    "«Yonga aylanish»ni surib, oʻrta chiziq qanday egilishini koʻring."
+   ],
+   "ru": [
+    "Лицо в виде «Строение». По линиям на нём видно, куда оно обращено.",
+    "Двигайте «Поворот вбок» и смотрите, как изгибается средняя линия."
+   ],
+   "vi": [
+    "Khuôn mặt ở chế độ cấu trúc. Nhìn các đường trên mặt để biết mặt đang hướng về đâu.",
+    "Kéo \"Xoay ngang\" và xem đường giữa cong ra sao."
+   ]
+  }
  },
  "02_hair.html": {
   "see": "뒤에서 본 머리입니다. 머리카락 끝이 어디에 닿는지로 길이를 적을 수 있습니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Hair seen from behind. You can describe its length by where the ends reach.",
+    "Set \"Side turn\" to 0 degrees and compare how the shape of the bangs changes the impression."
+   ],
+   "zh": [
+    "从背后看的头发。可以用发梢到达的位置来描述长度。",
+    "把“水平旋转”设为 0 度，比较刘海形状如何改变印象。"
+   ],
+   "ja": [
+    "後ろから見た髪です。毛先がどこに届くかで長さを書けます。",
+    "「横回転」を0度に戻し、前髪の形が印象をどう変えるか比べてください。"
+   ],
+   "uz": [
+    "Orqadan soch. Uchi qayergacha yetishiga qarab uzunligini yozish mumkin.",
+    "«Yonga aylanish»ni 0 darajaga qoʻyib, peshona sochi shakli taassurotni qanday oʻzgartirishini solishtiring."
+   ],
+   "ru": [
+    "Волосы сзади. Длину можно описать тем, докуда доходят концы.",
+    "Поставьте «Поворот вбок» на 0 градусов и сравните, как чёлка меняет впечатление."
+   ],
+   "vi": [
+    "Tóc nhìn từ sau. Có thể tả độ dài bằng chỗ đuôi tóc chạm tới.",
+    "Đặt \"Xoay ngang\" về 0 độ và so xem dáng tóc mái làm thay đổi ấn tượng thế nào."
+   ]
+  }
  },
  "03_body.html": {
   "see": "앞에서 본 몸의 덩어리입니다. 가슴, 골반, 무릎의 높이를 인물끼리 견주어 보세요.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The blocks of the body from the front. Compare the heights of chest, pelvis and knees between characters.",
+    "Change the pose to \"Y-shaped cheer\" and see how shoulders and sides change when the arms go up."
+   ],
+   "zh": [
+    "正面的身体体块。比较各人物胸部、骨盆、膝盖的高度。",
+    "把姿势换成“Y形欢呼”，看举起手臂时肩膀和体侧的变化。"
+   ],
+   "ja": [
+    "前から見た体のかたまりです。胸・骨盤・ひざの高さを人物どうしで比べてください。",
+    "ポーズを「Y字で喜ぶ」に変えて、腕を上げると肩と脇がどう変わるか見てください。"
+   ],
+   "uz": [
+    "Old tomondan tana boʻlaklari. Personajlarning koʻkrak, tos va tizza balandligini solishtiring.",
+    "Pozani «Y shaklida quvonish»ga oʻzgartirib, qoʻl koʻtarilganda yelka va biqin qanday oʻzgarishini koʻring."
+   ],
+   "ru": [
+    "Части тела спереди. Сравните у персонажей высоту груди, таза и коленей.",
+    "Смените позу на «Ликование буквой Y» и посмотрите, как меняются плечи и бока при поднятых руках."
+   ],
+   "vi": [
+    "Các khối cơ thể nhìn từ trước. So sánh độ cao của ngực, hông, gối giữa các nhân vật.",
+    "Đổi tư thế sang \"Reo hò chữ Y\" và xem khi giơ tay thì vai và sườn thay đổi thế nào."
+   ]
+  }
  },
  "05_clothes.html": {
   "see": "옷이 몸에 닿는 곳은 붉은색, 떠 있는 곳은 노란색과 푸른색입니다.",
@@ -217,7 +295,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Red shows where clothes touch the body; yellow and blue show where they float.",
+    "Increase \"Looseness\" in the Clothes panel and watch the touching areas shrink."
+   ],
+   "zh": [
+    "红色是衣服贴身处，黄色和蓝色是离开身体处。",
+    "在服装面板增大“松量”，看贴身处减少。"
+   ],
+   "ja": [
+    "服が体に触れる所は赤、浮いている所は黄色と青です。",
+    "服の操作パネルで「ゆとり」を増やし、触れる所が減るのを見てください。"
+   ],
+   "uz": [
+    "Kiyim tanaga tegadigan joy qizil, tegmaydigani sariq va koʻk.",
+    "Kiyim panelida «Kenglik»ni oshirib, tegadigan joylar kamayishini koʻring."
+   ],
+   "ru": [
+    "Красным показано, где одежда касается тела, жёлтым и синим — где отстаёт.",
+    "Увеличьте «Свободу» на панели одежды и смотрите, как касаний становится меньше."
+   ],
+   "vi": [
+    "Chỗ áo chạm người màu đỏ, chỗ hở màu vàng và xanh.",
+    "Tăng \"Độ rộng\" trong bảng trang phục và xem chỗ chạm giảm đi."
+   ]
+  }
  },
  "06_gesture.html": {
   "see": "뒤돌아보는 자세입니다. 목과 몸통이 각도를 나누어 맡았습니다.",
@@ -272,6 +376,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Looking back. The neck and the torso share the angle between them.",
+    "Switch the view to \"Structure\" and compare which way the chest and pelvis face."
+   ],
+   "zh": [
+    "回头的姿势。脖子和躯干分担了转动的角度。",
+    "切换到“结构”视图，比较胸部和骨盆的朝向。"
+   ],
+   "ja": [
+    "振り返るポーズです。首と胴が角度を分け合っています。",
+    "表示を「構造」に変えて、胸と骨盤の向きを比べてください。"
+   ],
+   "uz": [
+    "Ortga qarash pozasi. Burchakni boʻyin va gavda oʻzaro boʻlishgan.",
+    "Koʻrinishni «Tuzilish»ga oʻtkazib, koʻkrak va tos qayoqqa qaraganini solishtiring."
+   ],
+   "ru": [
+    "Взгляд назад. Поворот поделён между шеей и корпусом.",
+    "Включите «Строение» и сравните, куда обращены грудь и таз."
+   ],
+   "vi": [
+    "Tư thế ngoái lại. Cổ và thân chia nhau góc xoay.",
+    "Chuyển sang \"Cấu trúc\" và so sánh hướng của ngực và hông."
+   ]
+  }
  }
 }
