@@ -62,7 +62,7 @@ def prompt(m, st):
 COVER = ("Website top cover illustration, wide 16:9.\n16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline; bright daytime research lab.\n"
          f"Layout: a white fashion runway runs from the back to the front of the room, with a tall measuring stick marked in seven head-length blocks beside it. Three adult women models walk on it holding small blank cards: "
          f"Haru ({CHAR_EN['haru']}), Sia ({CHAR_EN['sia']}), Moa ({CHAR_EN['moa']}). "
-         "Right side: a judges' table with three small judges seen from behind and the Drawing Teacher (woman in her late thirties, dark navy bob, yellow pencil behind her right ear, gray work shirt). "
+         "Right side: a judges' table with three small judges seen from behind and the Drawing Teacher (woman in her late twenties, dark navy bob, yellow pencil behind her right ear, gray work shirt). "
          "Left side: the Professor (adult man, dark hair with a white streak, thick eyebrows, round glasses), a boxy CRT-monitor robot and a small fruit-fly researcher watching.\n"
          "Faces and hands in the central safe area. No text, letters, numbers or logos. All people are adults; modest clothing; not resembling any famous character.")
 

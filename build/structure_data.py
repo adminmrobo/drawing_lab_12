@@ -8,7 +8,7 @@ HARU = "Haru, an adult woman in her twenties, long straight pink hair with navy 
 SIA = "Sia, an adult woman in her twenties, long straight jet-black hair, gray eyes, small silver drop earrings"
 MOA = "Moa, an adult woman in her twenties, long wavy ash-beige hair, white frilled headband, white ribbon over her LEFT ear (viewer's right), amber eyes"
 DOC = "the Professor, an adult man in his thirties, spiky charcoal hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses"
-TEA = "the Art Teacher, an adult woman in her late thirties, chin-length dark navy bob, a small yellow pencil-shaped hairpin on the viewer's right, calm narrow eyes"
+TEA = "the Art Teacher, an adult woman in her late twenties, chin-length dark navy bob, a small yellow pencil-shaped hairpin on the viewer's right, calm narrow eyes"
 def P(c,*d,w=5): return [("path",q,c,w) for q in d]
 def L(c,*p,w=3): return [("line",list(q),c,w) for q in p]
 META = dict(repo="drawing_lab_12", series="구조 먼저 그리기 연구실 12 · 작화선생의 인체 교실", short="작화선생의 인체 교실", h1="구조 분해 — 모델의 자세에서 뼈대를 꺼낸다",

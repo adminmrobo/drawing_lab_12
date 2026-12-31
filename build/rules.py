@@ -71,8 +71,8 @@ def as_json():
                 checklist=CHECK, source="https://adminmrobo.github.io/drawing_lab_12/09_rules.html")
 
 def as_made(s):
-    """이미 만든 그림의 요청문에 쓴 문장으로 되돌린다(작화선생 나이만 다름)."""
-    return s.replace("Drawing Teacher is in her late twenties", "Drawing Teacher is in her late thirties").replace("woman in her late twenties, dark navy", "woman in her late thirties, dark navy")
+    """2026-12-31부터 요청문도 설정 나이(20대 후반)로 싣는다. 그림을 만들 때 쓴 문장은 docs/의 요청 기록에 남아 있다."""
+    return s
 
 def prompt_block():
     return ("DRAWING RULES (attach to every request):\n" + "\n".join("- " + e for _, _, e in BASELINE) + "\nCharacters:\n" + "\n".join("- " + e for _, _, _, e in CHARS)
