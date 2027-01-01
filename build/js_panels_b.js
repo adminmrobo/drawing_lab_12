@@ -236,9 +236,9 @@ P.p9_full=function(h){var pre=document.createElement('pre');pre.style.cssText='w
 /* 9-4 규칙 시험대 */
 var RTEST=[['성인 나이',/adult|twenties|thirties|성인/i,1],['두신',/heads? tall|7 heads|seven heads|두신/i,1],['노출 막기',/modest|no nudity|no revealing|노출/i,1],['캐릭터 고정값',/left ear|two (round )?buns|navy streak|round glasses|pencil/i,1],
   ['각도·포즈',/degree|three-quarter|view|turned|°/i,1],['옷 순서',/ under | over |layer/i,1],['글자 없음',/no text/i,1],['어려 보이는 낱말 빼기',/cute|little|petite|chibi|childlike|school ?uniform|schoolgirl|교복/i,0]];
-function rtest(t){var t2=t.split(RULES_EN).join('');return RTEST.map(function(r){var m=r[1].test(r[2]?t:t2);return [r[0],r[2]?m:!m];});}
+function rtest(t){var t2=t.split(RULES_EN).join('');return RTEST.map(function(r){var m=r[1].test(r[2]?t:t2);return [r[0],r[2]?m:!m,r[2]?0:1];});}
 P.p9_test=function(h){var ta=pick(h,'textarea');function up(){var R_=rtest(ta.value),n=R_.filter(function(x){return x[1];}).length;
-  h.innerHTML='<div class="board">'+R_.map(function(x){return '<div class="'+(x[1]?'good':'bad')+'"><span>'+x[0]+'</span><b>'+(x[1]?'통과':(x[0].indexOf('낱말')>=0?'걸림':'빠짐'))+'</b></div>';}).join('')+'</div>';
+  h.innerHTML='<div class="board">'+R_.map(function(x){return '<div class="'+(x[1]?'good':'bad')+'"><span>'+x[0]+'</span><b>'+(x[1]?'통과':(x[2]===1?'걸림':'빠짐'))+'</b></div>';}).join('')+'</div>';
   out(h).innerHTML='점검 <b>'+n+'/8</b> 통과. '+(n===8?verdict(true,'낱말 점검은 모두 통과입니다. 결과 그림은 7부 진단 순서로 다시 봅니다.'):'빠진 항목: '+R_.filter(function(x){return !x[1];}).map(function(x){return x[0];}).join(', '));}
   ta.addEventListener('input',up);ctl(h).querySelector('button[data-v=rules]').addEventListener('click',function(){if(ta.value.indexOf('DRAWING RULES')<0)ta.value=RULES_EN+'\n\n'+ta.value;up();});up();};
 
